@@ -930,12 +930,12 @@
   "mediaan": 50.0
  },
  "tas|big max": {
-  "ts": 1795621723.2075038,
+  "ts": 1795959959.4556491,
   "n": 2,
   "mediaan": 57.5
  },
  "vinted|tas|big max": {
-  "ts": 1795621724.7595263,
+  "ts": 1795959960.8350482,
   "n": 4,
   "mediaan": 46.5
  },
@@ -1276,6 +1276,11 @@
  },
  "vinted|afstandsmeter|bushnell": {
   "ts": 1795886865.4256663,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|afstandsmeter|garmin": {
+  "ts": 1795959964.1980572,
   "n": 0,
   "mediaan": null
  }
