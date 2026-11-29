@@ -545,14 +545,14 @@
   "mediaan": 650.0
  },
  "ijzers|mizuno": {
-  "ts": 1795557763.5012844,
-  "n": 3,
-  "mediaan": 475.0
+  "ts": 1795965811.6370244,
+  "n": 2,
+  "mediaan": 395.0
  },
  "vinted|ijzers|mizuno": {
-  "ts": 1795557764.7522602,
-  "n": 1,
-  "mediaan": 1150.0
+  "ts": 1795965813.6155624,
+  "n": 0,
+  "mediaan": null
  },
  "vinted|hybride|taylormade": {
   "ts": 1795879633.0026834,
@@ -615,14 +615,14 @@
   "mediaan": 30.0
  },
  "tas|ping": {
-  "ts": 1795618031.4567406,
+  "ts": 1795965817.2975152,
   "n": 1,
   "mediaan": 80.0
  },
  "vinted|tas|ping": {
-  "ts": 1795618032.9645035,
-  "n": 19,
-  "mediaan": 90.0
+  "ts": 1795965818.757118,
+  "n": 17,
+  "mediaan": 75.0
  },
  "driver|taylormade|m2": {
   "ts": 1795017872.4516087,
