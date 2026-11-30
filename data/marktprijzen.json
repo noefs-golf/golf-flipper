@@ -30,8 +30,8 @@
   "mediaan": null
  },
  "horloge|garmin": {
-  "ts": 1795773162.0329812,
-  "n": 11,
+  "ts": 1796048161.1833751,
+  "n": 12,
   "mediaan": 120.0
  },
  "vinted|horloge|garmin|s20": {
@@ -140,9 +140,9 @@
   "mediaan": null
  },
  "driver|taylormade": {
-  "ts": 1795776483.4977505,
-  "n": 4,
-  "mediaan": 97.5
+  "ts": 1796048155.9967673,
+  "n": 5,
+  "mediaan": 145.0
  },
  "vinted|driver|taylormade|sim2": {
   "ts": 1794935328.7622988,
@@ -355,9 +355,9 @@
   "mediaan": 59.5
  },
  "vinted|driver|taylormade": {
-  "ts": 1795776485.3038056,
-  "n": 58,
-  "mediaan": 85.0
+  "ts": 1796048157.4601426,
+  "n": 50,
+  "mediaan": 100.0
  },
  "fairway|callaway|bigbertha": {
   "ts": 1795876477.8602116,
@@ -465,14 +465,14 @@
   "mediaan": 70.0
  },
  "horloge|garmin|s60": {
-  "ts": 1795263951.2463045,
+  "ts": 1796048161.1833751,
   "n": 2,
-  "mediaan": 177.5
+  "mediaan": 175.0
  },
  "vinted|horloge|garmin|s60": {
-  "ts": 1795263952.8188572,
+  "ts": 1796048164.201271,
   "n": 10,
-  "mediaan": 180.0
+  "mediaan": 167.5
  },
  "fairway|taylormade|sim": {
   "ts": 1794990994.7374694,
