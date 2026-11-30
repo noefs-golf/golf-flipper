@@ -110,14 +110,14 @@
   "mediaan": 85.0
  },
  "tas|taylormade": {
-  "ts": 1795718579.6754112,
+  "ts": 1796060636.779826,
   "n": 4,
   "mediaan": 137.5
  },
  "vinted|tas|taylormade": {
-  "ts": 1795718580.9440043,
-  "n": 29,
-  "mediaan": 99.0
+  "ts": 1796060638.6114783,
+  "n": 28,
+  "mediaan": 75.0
  },
  "driver|mizuno|jpx": {
   "ts": 1794935319.2888665,
@@ -755,7 +755,7 @@
   "mediaan": 140.0
  },
  "vinted|putter|scotty cameron|newport": {
-  "ts": 1795715457.4451606,
+  "ts": 1796060633.1698842,
   "n": 43,
   "mediaan": 250.0
  },
