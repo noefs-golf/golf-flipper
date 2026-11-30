@@ -405,14 +405,14 @@
   "mediaan": 120.0
  },
  "driver|cobra": {
-  "ts": 1795715447.488571,
+  "ts": 1796056671.5042632,
   "n": 6,
   "mediaan": 130.0
  },
  "vinted|driver|cobra": {
-  "ts": 1795715449.025487,
-  "n": 58,
-  "mediaan": 84.5
+  "ts": 1796056672.9614558,
+  "n": 61,
+  "mediaan": 80.0
  },
  "putter|cleveland": {
   "ts": 1795858240.4024475,
@@ -505,14 +505,14 @@
   "mediaan": 80.0
  },
  "horloge|garmin|s12": {
-  "ts": 1795644086.8184364,
+  "ts": 1796056676.6166418,
   "n": 1,
   "mediaan": 119.99
  },
  "vinted|horloge|garmin|s12": {
-  "ts": 1795644088.3863177,
-  "n": 22,
-  "mediaan": 107.25
+  "ts": 1796056677.8854446,
+  "n": 21,
+  "mediaan": 109.5
  },
  "fairway|taylormade|stealth": {
   "ts": 1795982399.6838958,
