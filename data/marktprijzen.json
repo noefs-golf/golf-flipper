@@ -60,13 +60,13 @@
   "mediaan": 250.0
  },
  "hybride|callaway": {
-  "ts": 1795886855.0231307,
-  "n": 12,
+  "ts": 1796161193.812226,
+  "n": 13,
   "mediaan": 65.0
  },
  "vinted|hybride|callaway": {
-  "ts": 1795886856.7917054,
-  "n": 56,
+  "ts": 1796161195.3186653,
+  "n": 57,
   "mediaan": 90.0
  },
  "wedge|callaway": {
@@ -170,22 +170,22 @@
   "mediaan": 150.0
  },
  "ijzers|cobra|king": {
-  "ts": 1795897698.3419187,
+  "ts": 1796161199.0973012,
   "n": 0,
   "mediaan": null
  },
  "ijzers|cobra": {
-  "ts": 1795897698.3419187,
+  "ts": 1796161199.0973012,
   "n": 0,
   "mediaan": null
  },
  "vinted|ijzers|cobra|king": {
-  "ts": 1795897701.334955,
+  "ts": 1796161201.7233562,
   "n": 0,
   "mediaan": null
  },
  "vinted|ijzers|cobra": {
-  "ts": 1795897701.334955,
+  "ts": 1796161201.7233562,
   "n": 1,
   "mediaan": 25.0
  },
