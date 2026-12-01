@@ -1,13 +1,13 @@
 {
  "tas|callaway": {
-  "ts": 1795819463.905996,
+  "ts": 1796146176.5843031,
   "n": 10,
   "mediaan": 35.0
  },
  "vinted|tas|callaway": {
-  "ts": 1795819466.725002,
-  "n": 23,
-  "mediaan": 80.0
+  "ts": 1796146179.32074,
+  "n": 27,
+  "mediaan": 65.0
  },
  "vinted|putter|scotty cameron": {
   "ts": 1796131000.648699,
@@ -1323,5 +1323,20 @@
   "ts": 1796064540.681224,
   "n": 8,
   "mediaan": 90.0
+ },
+ "set|taylormade|burner": {
+  "ts": 1796146174.2585635,
+  "n": 0,
+  "mediaan": null
+ },
+ "tas|callaway|fusion": {
+  "ts": 1796146176.5843031,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|tas|callaway|fusion": {
+  "ts": 1796146179.32074,
+  "n": 0,
+  "mediaan": null
  }
 }
