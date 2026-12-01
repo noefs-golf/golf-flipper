@@ -10,8 +10,8 @@
   "mediaan": 80.0
  },
  "vinted|putter|scotty cameron": {
-  "ts": 1795858236.9570212,
-  "n": 47,
+  "ts": 1796131000.648699,
+  "n": 45,
   "mediaan": 200.0
  },
  "putter|mizuno": {
@@ -90,9 +90,9 @@
   "mediaan": 70.0
  },
  "driver|callaway": {
-  "ts": 1795858226.6534667,
-  "n": 22,
-  "mediaan": 152.5
+  "ts": 1796130994.1458895,
+  "n": 17,
+  "mediaan": 160.0
  },
  "vinted|driver|callaway": {
   "ts": 1795858229.3940222,
@@ -230,14 +230,14 @@
   "mediaan": 45.0
  },
  "driver|callaway|epic": {
-  "ts": 1795718569.9375756,
-  "n": 2,
-  "mediaan": 172.5
+  "ts": 1796130994.1458895,
+  "n": 3,
+  "mediaan": 190.0
  },
  "vinted|driver|callaway|epic": {
-  "ts": 1795718571.297111,
+  "ts": 1796130997.180701,
   "n": 13,
-  "mediaan": 165.0
+  "mediaan": 160.0
  },
  "ijzers|callaway|apex": {
   "ts": 1794939024.4668894,
@@ -455,13 +455,13 @@
   "mediaan": 185.0
  },
  "fairway|titleist": {
-  "ts": 1795797124.460132,
+  "ts": 1796131004.750112,
   "n": 1,
   "mediaan": 85.0
  },
  "vinted|fairway|titleist": {
-  "ts": 1795797126.0754414,
-  "n": 7,
+  "ts": 1796131006.169818,
+  "n": 9,
   "mediaan": 70.0
  },
  "horloge|garmin|s60": {
@@ -525,14 +525,14 @@
   "mediaan": 87.0
  },
  "driver|titleist": {
-  "ts": 1795613591.1390743,
-  "n": 3,
-  "mediaan": 350.0
+  "ts": 1796130987.530438,
+  "n": 4,
+  "mediaan": 260.0
  },
  "vinted|driver|titleist": {
-  "ts": 1795613592.6625967,
-  "n": 62,
-  "mediaan": 200.0
+  "ts": 1796130989.0024636,
+  "n": 59,
+  "mediaan": 230.0
  },
  "ijzers|taylormade": {
   "ts": 1796035515.6096516,
@@ -740,7 +740,7 @@
   "mediaan": null
  },
  "set|cleveland": {
-  "ts": 1795081753.6995797,
+  "ts": 1796130992.8783164,
   "n": 0,
   "mediaan": null
  },
