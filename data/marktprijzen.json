@@ -265,9 +265,9 @@
   "mediaan": null
  },
  "hybride|taylormade": {
-  "ts": 1795879631.5368934,
-  "n": 3,
-  "mediaan": 110.0
+  "ts": 1796139403.6925218,
+  "n": 4,
+  "mediaan": 95.0
  },
  "vinted|hybride|taylormade|sim2": {
   "ts": 1794939040.3066864,
@@ -555,9 +555,9 @@
   "mediaan": null
  },
  "vinted|hybride|taylormade": {
-  "ts": 1795879633.0026834,
-  "n": 67,
-  "mediaan": 93.0
+  "ts": 1796139405.3209467,
+  "n": 62,
+  "mediaan": 70.0
  },
  "set|taylormade": {
   "ts": 1796030296.156679,
@@ -920,13 +920,13 @@
   "mediaan": 45.0
  },
  "tas|cleveland": {
-  "ts": 1795699763.7781773,
+  "ts": 1796139398.689861,
   "n": 0,
   "mediaan": null
  },
  "vinted|tas|cleveland": {
-  "ts": 1795699765.3911972,
-  "n": 16,
+  "ts": 1796139400.0713375,
+  "n": 17,
   "mediaan": 50.0
  },
  "tas|big max": {
@@ -1010,12 +1010,12 @@
   "mediaan": null
  },
  "ijzers|cleveland": {
-  "ts": 1795779809.3903584,
+  "ts": 1796139393.716452,
   "n": 1,
   "mediaan": 275.0
  },
  "vinted|ijzers|cleveland": {
-  "ts": 1795779810.781426,
+  "ts": 1796139395.2159271,
   "n": 1,
   "mediaan": 6.0
  },
