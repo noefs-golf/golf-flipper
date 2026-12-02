@@ -80,13 +80,13 @@
   "mediaan": 54.5
  },
  "wedge|titleist": {
-  "ts": 1795972457.9792879,
+  "ts": 1796240135.766922,
   "n": 4,
   "mediaan": 200.0
  },
  "vinted|wedge|titleist": {
-  "ts": 1795972459.1607273,
-  "n": 88,
+  "ts": 1796240137.0299249,
+  "n": 85,
   "mediaan": 70.0
  },
  "driver|callaway": {
@@ -1100,12 +1100,12 @@
   "mediaan": null
  },
  "tas|sun mountain": {
-  "ts": 1795869012.750526,
+  "ts": 1796240126.1143303,
   "n": 1,
   "mediaan": 79.0
  },
  "vinted|tas|sun mountain": {
-  "ts": 1795869014.6026368,
+  "ts": 1796240127.5061128,
   "n": 0,
   "mediaan": null
  },
@@ -1403,5 +1403,15 @@
   "ts": 1796233063.255739,
   "n": 0,
   "mediaan": null
+ },
+ "hybride|taylormade|rbz": {
+  "ts": 1796240130.990959,
+  "n": 1,
+  "mediaan": 65.0
+ },
+ "vinted|hybride|taylormade|rbz": {
+  "ts": 1796240132.3450813,
+  "n": 8,
+  "mediaan": 76.5
  }
 }
