@@ -95,9 +95,9 @@
   "mediaan": 160.0
  },
  "vinted|driver|callaway": {
-  "ts": 1795858229.3940222,
-  "n": 66,
-  "mediaan": 80.0
+  "ts": 1796200176.2606397,
+  "n": 64,
+  "mediaan": 62.5
  },
  "putter|odyssey": {
   "ts": 1795975669.9418159,
@@ -315,14 +315,14 @@
   "mediaan": 90.0
  },
  "driver|callaway|bigbertha": {
-  "ts": 1795600772.6786351,
+  "ts": 1796200174.6966555,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|callaway|bigbertha": {
-  "ts": 1795600779.6692793,
+  "ts": 1796200176.2606397,
   "n": 3,
-  "mediaan": 34.0
+  "mediaan": 24.9
  },
  "putter|ping": {
   "ts": 1796072131.1585147,
