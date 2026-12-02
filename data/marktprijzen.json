@@ -585,9 +585,9 @@
   "mediaan": null
  },
  "set|callaway": {
-  "ts": 1795691011.3403783,
-  "n": 3,
-  "mediaan": 600.0
+  "ts": 1796254986.6219537,
+  "n": 4,
+  "mediaan": 750.0
  },
  "wedge|taylormade": {
   "ts": 1796113880.9917703,
@@ -695,7 +695,7 @@
   "mediaan": null
  },
  "set|titleist": {
-  "ts": 1795608515.1624107,
+  "ts": 1796254989.2655678,
   "n": 0,
   "mediaan": null
  },
@@ -1413,5 +1413,25 @@
   "ts": 1796240132.3450813,
   "n": 8,
   "mediaan": 76.5
+ },
+ "hybride|cleveland": {
+  "ts": 1796254981.6728377,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|hybride|cleveland": {
+  "ts": 1796254983.0919192,
+  "n": 17,
+  "mediaan": 48.0
+ },
+ "set|callaway|apex": {
+  "ts": 1796254986.6219537,
+  "n": 0,
+  "mediaan": null
+ },
+ "set|titleist|t200": {
+  "ts": 1796254989.2655678,
+  "n": 0,
+  "mediaan": null
  }
 }
