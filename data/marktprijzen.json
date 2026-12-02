@@ -830,9 +830,9 @@
   "mediaan": 79.0
  },
  "set|cobra": {
-  "ts": 1795117319.2744179,
-  "n": 4,
-  "mediaan": 300.0
+  "ts": 1796209282.791025,
+  "n": 5,
+  "mediaan": 350.0
  },
  "wedge|taylormade|burner": {
   "ts": 1795117321.0473325,
@@ -1358,5 +1358,20 @@
   "ts": 1796153364.1363807,
   "n": 1,
   "mediaan": 175.0
+ },
+ "set|cobra|king": {
+  "ts": 1796209282.791025,
+  "n": 0,
+  "mediaan": null
+ },
+ "hybride|mizuno": {
+  "ts": 1796209286.8180785,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|hybride|mizuno": {
+  "ts": 1796209288.105031,
+  "n": 45,
+  "mediaan": 30.0
  }
 }
