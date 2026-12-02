@@ -305,14 +305,14 @@
   "mediaan": 300.0
  },
  "driver|ping": {
-  "ts": 1795861885.2037778,
+  "ts": 1796225918.9584432,
   "n": 1,
   "mediaan": 100.0
  },
  "vinted|driver|ping": {
-  "ts": 1795861886.8106196,
-  "n": 47,
-  "mediaan": 90.0
+  "ts": 1796225920.6215258,
+  "n": 42,
+  "mediaan": 67.5
  },
  "driver|callaway|bigbertha": {
   "ts": 1796200174.6966555,
@@ -425,14 +425,14 @@
   "mediaan": 69.5
  },
  "horloge|garmin|s40": {
-  "ts": 1795476633.7813156,
+  "ts": 1796225924.1371849,
   "n": 1,
   "mediaan": 120.0
  },
  "vinted|horloge|garmin|s40": {
-  "ts": 1795476635.4509337,
-  "n": 5,
-  "mediaan": 100.0
+  "ts": 1796225925.6007185,
+  "n": 6,
+  "mediaan": 97.5
  },
  "vinted|horloge|garmin": {
   "ts": 1795972454.4564495,
