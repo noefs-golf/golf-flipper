@@ -1373,5 +1373,25 @@
   "ts": 1796209288.105031,
   "n": 45,
   "mediaan": 30.0
+ },
+ "hybride|callaway|aismoke": {
+  "ts": 1796217260.643428,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|hybride|callaway|aismoke": {
+  "ts": 1796217262.0146217,
+  "n": 0,
+  "mediaan": null
+ },
+ "tas|ping|g425": {
+  "ts": 1796217265.6005616,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|tas|ping|g425": {
+  "ts": 1796217266.9822943,
+  "n": 0,
+  "mediaan": null
  }
 }
