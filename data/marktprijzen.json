@@ -405,7 +405,7 @@
   "mediaan": 120.0
  },
  "driver|cobra": {
-  "ts": 1796056671.5042632,
+  "ts": 1796341991.1078331,
   "n": 6,
   "mediaan": 130.0
  },
@@ -1020,14 +1020,14 @@
   "mediaan": 6.0
  },
  "driver|taylormade|burner": {
-  "ts": 1795708096.9256809,
+  "ts": 1796341986.1753607,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|taylormade|burner": {
-  "ts": 1795708098.3542163,
-  "n": 21,
-  "mediaan": 60.0
+  "ts": 1796341987.4932446,
+  "n": 19,
+  "mediaan": 50.0
  },
  "trolley|mizuno": {
   "ts": 1795854474.2932117,
@@ -1155,13 +1155,13 @@
   "mediaan": null
  },
  "driver|cobra|king": {
-  "ts": 1795972435.3460693,
+  "ts": 1796341991.1078331,
   "n": 3,
   "mediaan": 30.0
  },
  "vinted|driver|cobra|king": {
-  "ts": 1795972436.7723277,
-  "n": 34,
+  "ts": 1796341993.8149755,
+  "n": 33,
   "mediaan": 40.0
  },
  "driver|taylormade|stealth": {
