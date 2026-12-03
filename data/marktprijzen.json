@@ -380,14 +380,14 @@
   "mediaan": 57.0
  },
  "driver|srixon": {
-  "ts": 1795972440.2569764,
+  "ts": 1796314058.3710737,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|srixon": {
-  "ts": 1795972441.4589934,
-  "n": 20,
-  "mediaan": 130.0
+  "ts": 1796314059.8398502,
+  "n": 19,
+  "mediaan": 99.9
  },
  "driver|cleveland|launcher": {
   "ts": 1794951050.5364957,
@@ -1215,7 +1215,7 @@
   "mediaan": 85.0
  },
  "trolley|callaway": {
-  "ts": 1795725975.8839533,
+  "ts": 1796314063.6644282,
   "n": 0,
   "mediaan": null
  },
