@@ -245,9 +245,9 @@
   "mediaan": 450.0
  },
  "ijzers|callaway": {
-  "ts": 1796043005.9188378,
-  "n": 8,
-  "mediaan": 265.0
+  "ts": 1796304847.7668672,
+  "n": 6,
+  "mediaan": 215.0
  },
  "vinted|ijzers|callaway|apex": {
   "ts": 1794939030.3826895,
@@ -255,9 +255,9 @@
   "mediaan": 600.0
  },
  "vinted|ijzers|callaway": {
-  "ts": 1796043008.2490146,
+  "ts": 1796304849.3287065,
   "n": 4,
-  "mediaan": 329.5
+  "mediaan": 505.0
  },
  "hybride|taylormade|sim2": {
   "ts": 1794939037.3321655,
@@ -435,9 +435,9 @@
   "mediaan": 97.5
  },
  "vinted|horloge|garmin": {
-  "ts": 1795972454.4564495,
-  "n": 78,
-  "mediaan": 112.5
+  "ts": 1796304864.3783574,
+  "n": 76,
+  "mediaan": 115.0
  },
  "putter|taylormade|spider": {
   "ts": 1794986438.9129994,
@@ -615,12 +615,12 @@
   "mediaan": 30.0
  },
  "tas|ping": {
-  "ts": 1795965817.2975152,
+  "ts": 1796304871.4348123,
   "n": 1,
   "mediaan": 80.0
  },
  "vinted|tas|ping": {
-  "ts": 1795965818.757118,
+  "ts": 1796304872.9261556,
   "n": 17,
   "mediaan": 75.0
  },
@@ -640,14 +640,14 @@
   "mediaan": 90.0
  },
  "horloge|garmin|s42": {
-  "ts": 1795636896.5368464,
+  "ts": 1796304857.9975107,
   "n": 1,
   "mediaan": 225.0
  },
  "vinted|horloge|garmin|s42": {
-  "ts": 1795636898.0138857,
-  "n": 12,
-  "mediaan": 145.0
+  "ts": 1796304859.421124,
+  "n": 10,
+  "mediaan": 155.0
  },
  "vinted|driver|mizuno": {
   "ts": 1796153348.8936229,
@@ -845,14 +845,14 @@
   "mediaan": 32.45
  },
  "horloge|garmin|s44": {
-  "ts": 1795120888.9149168,
+  "ts": 1796304863.0328248,
   "n": 0,
   "mediaan": null
  },
  "vinted|horloge|garmin|s44": {
-  "ts": 1795120890.5636873,
-  "n": 2,
-  "mediaan": 225.0
+  "ts": 1796304864.3783574,
+  "n": 4,
+  "mediaan": 200.0
  },
  "tas|callaway|bigbertha": {
   "ts": 1796247571.5505219,
@@ -1110,14 +1110,14 @@
   "mediaan": null
  },
  "tas|cobra": {
-  "ts": 1795861890.6633725,
+  "ts": 1796304852.9339294,
   "n": 0,
   "mediaan": null
  },
  "vinted|tas|cobra": {
-  "ts": 1795861891.9486833,
-  "n": 20,
-  "mediaan": 64.5
+  "ts": 1796304854.3135338,
+  "n": 23,
+  "mediaan": 75.0
  },
  "tas|mizuno": {
   "ts": 1796296194.774435,
