@@ -110,14 +110,14 @@
   "mediaan": 89.5
  },
  "tas|taylormade": {
-  "ts": 1796060636.779826,
+  "ts": 1796328109.2265036,
   "n": 4,
   "mediaan": 137.5
  },
  "vinted|tas|taylormade": {
-  "ts": 1796060638.6114783,
-  "n": 28,
-  "mediaan": 75.0
+  "ts": 1796328110.5103557,
+  "n": 27,
+  "mediaan": 80.0
  },
  "driver|mizuno|jpx": {
   "ts": 1794935319.2888665,
@@ -570,7 +570,7 @@
   "mediaan": null
  },
  "ijzers|srixon": {
-  "ts": 1795010621.4520917,
+  "ts": 1796328104.2262924,
   "n": 0,
   "mediaan": null
  },
@@ -580,7 +580,7 @@
   "mediaan": null
  },
  "vinted|ijzers|srixon": {
-  "ts": 1795010624.4505777,
+  "ts": 1796328105.7277162,
   "n": 0,
   "mediaan": null
  },
@@ -1433,5 +1433,15 @@
   "ts": 1796254989.2655678,
   "n": 0,
   "mediaan": null
+ },
+ "putter|odyssey|jailbird": {
+  "ts": 1796328099.2294712,
+  "n": 1,
+  "mediaan": 150.0
+ },
+ "vinted|putter|odyssey|jailbird": {
+  "ts": 1796328100.771098,
+  "n": 7,
+  "mediaan": 220.0
  }
 }
