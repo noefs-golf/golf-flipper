@@ -30,8 +30,8 @@
   "mediaan": null
  },
  "horloge|garmin": {
-  "ts": 1796048161.1833751,
-  "n": 12,
+  "ts": 1796321188.3920746,
+  "n": 11,
   "mediaan": 120.0
  },
  "vinted|horloge|garmin|s20": {
@@ -505,14 +505,14 @@
   "mediaan": 80.0
  },
  "horloge|garmin|s12": {
-  "ts": 1796056676.6166418,
+  "ts": 1796321190.0966978,
   "n": 1,
   "mediaan": 119.99
  },
  "vinted|horloge|garmin|s12": {
-  "ts": 1796056677.8854446,
-  "n": 21,
-  "mediaan": 109.5
+  "ts": 1796321192.1492012,
+  "n": 24,
+  "mediaan": 102.5
  },
  "fairway|taylormade|stealth": {
   "ts": 1795982399.6838958,
@@ -820,14 +820,14 @@
   "mediaan": 92.0
  },
  "hybride|titleist": {
-  "ts": 1795792964.3332925,
-  "n": 6,
-  "mediaan": 122.5
+  "ts": 1796321182.6737614,
+  "n": 5,
+  "mediaan": 125.0
  },
  "vinted|hybride|titleist": {
-  "ts": 1795792965.6618123,
-  "n": 35,
-  "mediaan": 79.0
+  "ts": 1796321184.769369,
+  "n": 36,
+  "mediaan": 82.5
  },
  "set|cobra": {
   "ts": 1796209282.791025,
