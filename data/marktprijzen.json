@@ -590,14 +590,14 @@
   "mediaan": 750.0
  },
  "wedge|taylormade": {
-  "ts": 1796113880.9917703,
+  "ts": 1796383451.0345259,
   "n": 1,
   "mediaan": 75.0
  },
  "vinted|wedge|taylormade": {
-  "ts": 1796113882.7891674,
-  "n": 76,
-  "mediaan": 64.5
+  "ts": 1796383454.1958082,
+  "n": 74,
+  "mediaan": 55.0
  },
  "driver|callaway|paradym": {
   "ts": 1795014017.7396607,
@@ -1443,5 +1443,25 @@
   "ts": 1796328100.771098,
   "n": 7,
   "mediaan": 220.0
+ },
+ "wedge|taylormade|m4": {
+  "ts": 1796383451.0345259,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|wedge|taylormade|m4": {
+  "ts": 1796383454.1958082,
+  "n": 2,
+  "mediaan": 52.0
+ },
+ "hybride|taylormade|sldr": {
+  "ts": 1796383461.2044017,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|hybride|taylormade|sldr": {
+  "ts": 1796383462.5068326,
+  "n": 1,
+  "mediaan": 45.0
  }
 }
