@@ -445,9 +445,9 @@
   "mediaan": 159.0
  },
  "putter|taylormade": {
-  "ts": 1796064533.9903345,
-  "n": 4,
-  "mediaan": 152.0
+  "ts": 1796405720.0503898,
+  "n": 5,
+  "mediaan": 159.0
  },
  "vinted|putter|taylormade|spider": {
   "ts": 1794986442.124068,
@@ -635,8 +635,8 @@
   "mediaan": 150.0
  },
  "vinted|putter|taylormade": {
-  "ts": 1796064535.7083666,
-  "n": 47,
+  "ts": 1796405721.5365877,
+  "n": 45,
   "mediaan": 90.0
  },
  "horloge|garmin|s42": {
