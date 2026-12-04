@@ -340,7 +340,7 @@
   "mediaan": null
  },
  "fairway|taylormade": {
-  "ts": 1796123090.9278746,
+  "ts": 1796397325.0445023,
   "n": 5,
   "mediaan": 75.0
  },
@@ -350,9 +350,9 @@
   "mediaan": 97.5
  },
  "vinted|fairway|taylormade": {
-  "ts": 1796123094.5521977,
-  "n": 25,
-  "mediaan": 59.0
+  "ts": 1796397326.5860786,
+  "n": 26,
+  "mediaan": 59.5
  },
  "vinted|driver|taylormade": {
   "ts": 1796335135.1457086,
