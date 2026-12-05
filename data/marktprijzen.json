@@ -1468,5 +1468,15 @@
   "ts": 1796466972.0675309,
   "n": 0,
   "mediaan": null
+ },
+ "tas|cobra|king": {
+  "ts": 1796470504.0036895,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|tas|cobra|king": {
+  "ts": 1796470505.4191704,
+  "n": 3,
+  "mediaan": 30.0
  }
 }
