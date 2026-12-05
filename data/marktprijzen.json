@@ -395,7 +395,7 @@
   "mediaan": null
  },
  "driver|cleveland": {
-  "ts": 1795371598.983524,
+  "ts": 1796484411.7937496,
   "n": 0,
   "mediaan": null
  },
@@ -410,9 +410,9 @@
   "mediaan": 130.0
  },
  "vinted|driver|cobra": {
-  "ts": 1796056672.9614558,
-  "n": 61,
-  "mediaan": 80.0
+  "ts": 1796484402.8535185,
+  "n": 59,
+  "mediaan": 65.0
  },
  "putter|cleveland": {
   "ts": 1796335139.210065,
@@ -525,13 +525,13 @@
   "mediaan": 87.0
  },
  "driver|titleist": {
-  "ts": 1796130987.530438,
-  "n": 4,
-  "mediaan": 260.0
+  "ts": 1796484406.4571524,
+  "n": 3,
+  "mediaan": 170.0
  },
  "vinted|driver|titleist": {
-  "ts": 1796130989.0024636,
-  "n": 59,
+  "ts": 1796484408.044606,
+  "n": 57,
   "mediaan": 230.0
  },
  "ijzers|taylormade": {
@@ -885,9 +885,9 @@
   "mediaan": null
  },
  "vinted|driver|cleveland": {
-  "ts": 1795205122.4438853,
-  "n": 31,
-  "mediaan": 70.0
+  "ts": 1796484413.7212732,
+  "n": 33,
+  "mediaan": 85.0
  },
  "putter|callaway|bigbertha": {
   "ts": 1795205138.2419531,
