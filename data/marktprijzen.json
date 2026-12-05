@@ -80,14 +80,14 @@
   "mediaan": 55.0
  },
  "wedge|titleist": {
-  "ts": 1796240135.766922,
+  "ts": 1796509533.6072638,
   "n": 4,
   "mediaan": 200.0
  },
  "vinted|wedge|titleist": {
-  "ts": 1796240137.0299249,
-  "n": 85,
-  "mediaan": 70.0
+  "ts": 1796509535.4299166,
+  "n": 84,
+  "mediaan": 69.5
  },
  "driver|callaway": {
   "ts": 1796392930.008793,
@@ -215,7 +215,7 @@
   "mediaan": null
  },
  "wedge|ping": {
-  "ts": 1796064549.2776377,
+  "ts": 1796509539.0149639,
   "n": 1,
   "mediaan": 30.0
  },
@@ -225,9 +225,9 @@
   "mediaan": 80.0
  },
  "vinted|wedge|ping": {
-  "ts": 1796064550.5399637,
+  "ts": 1796509540.8115659,
   "n": 47,
-  "mediaan": 45.0
+  "mediaan": 58.0
  },
  "driver|callaway|epic": {
   "ts": 1796130994.1458895,
