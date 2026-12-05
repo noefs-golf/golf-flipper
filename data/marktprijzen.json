@@ -125,7 +125,7 @@
   "mediaan": null
  },
  "driver|mizuno": {
-  "ts": 1796153347.2716374,
+  "ts": 1796466966.8376913,
   "n": 0,
   "mediaan": null
  },
@@ -650,9 +650,9 @@
   "mediaan": 155.0
  },
  "vinted|driver|mizuno": {
-  "ts": 1796153348.8936229,
-  "n": 31,
-  "mediaan": 75.0
+  "ts": 1796466968.1472523,
+  "n": 30,
+  "mediaan": 70.0
  },
  "wedge|mizuno": {
   "ts": 1795021937.4464123,
@@ -995,14 +995,14 @@
   "mediaan": null
  },
  "driver|pxg": {
-  "ts": 1795350281.1523225,
+  "ts": 1796466961.2894323,
   "n": 2,
   "mediaan": 274.5
  },
  "vinted|driver|pxg": {
-  "ts": 1795350282.5414135,
-  "n": 11,
-  "mediaan": 220.0
+  "ts": 1796466963.027831,
+  "n": 10,
+  "mediaan": 212.5
  },
  "trolley|ping": {
   "ts": 1795354800.7014303,
@@ -1280,7 +1280,7 @@
   "mediaan": null
  },
  "vinted|afstandsmeter|garmin": {
-  "ts": 1795959964.1980572,
+  "ts": 1796466972.0675309,
   "n": 0,
   "mediaan": null
  },
@@ -1463,5 +1463,10 @@
   "ts": 1796383462.5068326,
   "n": 1,
   "mediaan": 45.0
+ },
+ "vinted|afstandsmeter|garmin|g30": {
+  "ts": 1796466972.0675309,
+  "n": 0,
+  "mediaan": null
  }
 }
