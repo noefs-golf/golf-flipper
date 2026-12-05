@@ -1,13 +1,13 @@
 {
  "tas|callaway": {
-  "ts": 1796146176.5843031,
+  "ts": 1796478608.3071501,
   "n": 10,
   "mediaan": 35.0
  },
  "vinted|tas|callaway": {
-  "ts": 1796146179.32074,
-  "n": 27,
-  "mediaan": 65.0
+  "ts": 1796478610.281756,
+  "n": 22,
+  "mediaan": 77.5
  },
  "vinted|putter|scotty cameron": {
   "ts": 1796131000.648699,
@@ -1478,5 +1478,15 @@
   "ts": 1796470505.4191704,
   "n": 3,
   "mediaan": 30.0
+ },
+ "set|scotty cameron|m4": {
+  "ts": 1796478605.6830158,
+  "n": 0,
+  "mediaan": null
+ },
+ "set|scotty cameron": {
+  "ts": 1796478605.6830158,
+  "n": 0,
+  "mediaan": null
  }
 }
