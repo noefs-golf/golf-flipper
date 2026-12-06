@@ -30,7 +30,7 @@
   "mediaan": null
  },
  "horloge|garmin": {
-  "ts": 1796321188.3920746,
+  "ts": 1796585695.4225893,
   "n": 11,
   "mediaan": 120.0
  },
@@ -435,8 +435,8 @@
   "mediaan": 100.0
  },
  "vinted|horloge|garmin": {
-  "ts": 1796304864.3783574,
-  "n": 76,
+  "ts": 1796585697.149311,
+  "n": 85,
   "mediaan": 115.0
  },
  "putter|taylormade|spider": {
@@ -1195,14 +1195,14 @@
   "mediaan": 95.0
  },
  "hybride|taylormade|burner": {
-  "ts": 1795625641.234526,
+  "ts": 1796585700.7818973,
   "n": 0,
   "mediaan": null
  },
  "vinted|hybride|taylormade|burner": {
-  "ts": 1795625642.4602306,
-  "n": 4,
-  "mediaan": 55.0
+  "ts": 1796585702.2690084,
+  "n": 3,
+  "mediaan": 60.0
  },
  "driver|taylormade|r11": {
   "ts": 1795718574.9284828,
