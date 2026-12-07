@@ -90,9 +90,9 @@
   "mediaan": 69.5
  },
  "driver|callaway": {
-  "ts": 1796392930.008793,
-  "n": 17,
-  "mediaan": 160.0
+  "ts": 1796669751.6591868,
+  "n": 18,
+  "mediaan": 170.0
  },
  "vinted|driver|callaway": {
   "ts": 1796474121.3440926,
@@ -1005,7 +1005,7 @@
   "mediaan": 212.5
  },
  "trolley|ping": {
-  "ts": 1795354800.7014303,
+  "ts": 1796669753.486996,
   "n": 0,
   "mediaan": null
  },
