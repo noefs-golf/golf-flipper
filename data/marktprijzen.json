@@ -10,9 +10,9 @@
   "mediaan": 77.5
  },
  "vinted|putter|scotty cameron": {
-  "ts": 1796131000.648699,
-  "n": 45,
-  "mediaan": 200.0
+  "ts": 1796629348.5432303,
+  "n": 54,
+  "mediaan": 222.5
  },
  "putter|mizuno": {
   "ts": 1796401703.0153308,
@@ -280,9 +280,9 @@
   "mediaan": null
  },
  "fairway|callaway": {
-  "ts": 1796064544.1922925,
-  "n": 11,
-  "mediaan": 85.0
+  "ts": 1796629338.3098762,
+  "n": 8,
+  "mediaan": 62.5
  },
  "vinted|fairway|callaway|aismoke": {
   "ts": 1795561323.3434334,
@@ -290,9 +290,9 @@
   "mediaan": null
  },
  "vinted|fairway|callaway": {
-  "ts": 1796064545.7697809,
-  "n": 37,
-  "mediaan": 45.0
+  "ts": 1796629341.7108653,
+  "n": 36,
+  "mediaan": 42.25
  },
  "driver|taylormade|qi10": {
   "ts": 1794943835.129489,
@@ -615,12 +615,12 @@
   "mediaan": 30.0
  },
  "tas|ping": {
-  "ts": 1796304871.4348123,
+  "ts": 1796629352.180143,
   "n": 1,
   "mediaan": 80.0
  },
  "vinted|tas|ping": {
-  "ts": 1796304872.9261556,
+  "ts": 1796629353.4853895,
   "n": 17,
   "mediaan": 75.0
  },
@@ -745,12 +745,12 @@
   "mediaan": null
  },
  "fairway|callaway|epic": {
-  "ts": 1795596734.2983484,
+  "ts": 1796629338.3098762,
   "n": 0,
   "mediaan": null
  },
  "vinted|fairway|callaway|epic": {
-  "ts": 1795596735.5850737,
+  "ts": 1796629341.7108653,
   "n": 1,
   "mediaan": 140.0
  },
