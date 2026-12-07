@@ -110,14 +110,14 @@
   "mediaan": 82.5
  },
  "tas|taylormade": {
-  "ts": 1796328109.2265036,
+  "ts": 1796640231.0396452,
   "n": 4,
   "mediaan": 137.5
  },
  "vinted|tas|taylormade": {
-  "ts": 1796328110.5103557,
-  "n": 27,
-  "mediaan": 80.0
+  "ts": 1796640232.4218216,
+  "n": 28,
+  "mediaan": 117.5
  },
  "driver|mizuno|jpx": {
   "ts": 1794935319.2888665,
@@ -325,13 +325,13 @@
   "mediaan": 24.9
  },
  "putter|ping": {
-  "ts": 1796374457.4717996,
-  "n": 11,
-  "mediaan": 75.0
+  "ts": 1796640221.130047,
+  "n": 12,
+  "mediaan": 67.5
  },
  "vinted|putter|ping": {
-  "ts": 1796374459.0950184,
-  "n": 64,
+  "ts": 1796640222.5634675,
+  "n": 62,
   "mediaan": 55.0
  },
  "fairway|taylormade|m6": {
@@ -1120,12 +1120,12 @@
   "mediaan": 75.0
  },
  "tas|mizuno": {
-  "ts": 1796296194.774435,
+  "ts": 1796640216.1787593,
   "n": 0,
   "mediaan": null
  },
  "vinted|tas|mizuno": {
-  "ts": 1796296196.2116528,
+  "ts": 1796640217.6630497,
   "n": 18,
   "mediaan": 75.5
  },
@@ -1513,5 +1513,15 @@
   "ts": 1796635022.8609257,
   "n": 0,
   "mediaan": null
+ },
+ "putter|taylormade|burner": {
+  "ts": 1796640226.172779,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|putter|taylormade|burner": {
+  "ts": 1796640227.4974368,
+  "n": 1,
+  "mediaan": 45.0
  }
 }
