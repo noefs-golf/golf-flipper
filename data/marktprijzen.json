@@ -800,14 +800,14 @@
   "mediaan": null
  },
  "fairway|ping": {
-  "ts": 1796413774.7623491,
+  "ts": 1796750233.7823513,
   "n": 1,
   "mediaan": 25.0
  },
  "vinted|fairway|ping": {
-  "ts": 1796413776.0973318,
-  "n": 7,
-  "mediaan": 69.0
+  "ts": 1796750235.0588875,
+  "n": 6,
+  "mediaan": 66.0
  },
  "fairway|callaway|mavrik": {
   "ts": 1795105768.4643698,
