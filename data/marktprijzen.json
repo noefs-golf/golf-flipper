@@ -70,14 +70,14 @@
   "mediaan": 90.0
  },
  "wedge|callaway": {
-  "ts": 1796455044.9860907,
-  "n": 3,
+  "ts": 1796714749.5813088,
+  "n": 4,
   "mediaan": 75.0
  },
  "vinted|wedge|callaway": {
-  "ts": 1796455046.7403424,
-  "n": 75,
-  "mediaan": 55.0
+  "ts": 1796714751.1382241,
+  "n": 80,
+  "mediaan": 60.0
  },
  "wedge|titleist": {
   "ts": 1796509533.6072638,
@@ -265,7 +265,7 @@
   "mediaan": null
  },
  "hybride|taylormade": {
-  "ts": 1796455040.0027223,
+  "ts": 1796714759.2747827,
   "n": 3,
   "mediaan": 110.0
  },
@@ -555,9 +555,9 @@
   "mediaan": 1095.0
  },
  "vinted|hybride|taylormade": {
-  "ts": 1796455041.6110253,
-  "n": 63,
-  "mediaan": 70.0
+  "ts": 1796714760.6342518,
+  "n": 61,
+  "mediaan": 79.0
  },
  "set|taylormade": {
   "ts": 1796541447.2377644,
@@ -1533,5 +1533,15 @@
   "ts": 1796643993.2212915,
   "n": 0,
   "mediaan": null
+ },
+ "tas|scotty cameron": {
+  "ts": 1796714754.7118366,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|tas|scotty cameron": {
+  "ts": 1796714755.8929691,
+  "n": 2,
+  "mediaan": 750.0
  }
 }
