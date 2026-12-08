@@ -95,8 +95,8 @@
   "mediaan": 170.0
  },
  "vinted|driver|callaway": {
-  "ts": 1796474121.3440926,
-  "n": 62,
+  "ts": 1796737539.1640968,
+  "n": 59,
   "mediaan": 75.0
  },
  "putter|odyssey": {
@@ -315,12 +315,12 @@
   "mediaan": 79.5
  },
  "driver|callaway|bigbertha": {
-  "ts": 1796474119.7801692,
+  "ts": 1796737537.8594072,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|callaway|bigbertha": {
-  "ts": 1796474121.3440926,
+  "ts": 1796737539.1640968,
   "n": 3,
   "mediaan": 24.9
  },
@@ -1365,13 +1365,13 @@
   "mediaan": null
  },
  "hybride|mizuno": {
-  "ts": 1796209286.8180785,
-  "n": 0,
-  "mediaan": null
+  "ts": 1796737532.5757997,
+  "n": 1,
+  "mediaan": 90.0
  },
  "vinted|hybride|mizuno": {
-  "ts": 1796209288.105031,
-  "n": 45,
+  "ts": 1796737533.975973,
+  "n": 43,
   "mediaan": 30.0
  },
  "hybride|callaway|aismoke": {
