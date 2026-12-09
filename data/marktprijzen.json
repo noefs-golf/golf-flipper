@@ -125,7 +125,7 @@
   "mediaan": null
  },
  "driver|mizuno": {
-  "ts": 1796466966.8376913,
+  "ts": 1796859129.7328458,
   "n": 0,
   "mediaan": null
  },
@@ -525,14 +525,14 @@
   "mediaan": 87.0
  },
  "driver|titleist": {
-  "ts": 1796484406.4571524,
+  "ts": 1796859134.8464518,
   "n": 3,
   "mediaan": 170.0
  },
  "vinted|driver|titleist": {
-  "ts": 1796484408.044606,
-  "n": 57,
-  "mediaan": 230.0
+  "ts": 1796859136.1695337,
+  "n": 60,
+  "mediaan": 200.0
  },
  "ijzers|taylormade": {
   "ts": 1796599540.9763215,
@@ -650,9 +650,9 @@
   "mediaan": 160.0
  },
  "vinted|driver|mizuno": {
-  "ts": 1796466968.1472523,
-  "n": 30,
-  "mediaan": 70.0
+  "ts": 1796859131.1182146,
+  "n": 27,
+  "mediaan": 65.0
  },
  "wedge|mizuno": {
   "ts": 1795021937.4464123,
