@@ -305,14 +305,14 @@
   "mediaan": 300.0
  },
  "driver|ping": {
-  "ts": 1796556595.75498,
+  "ts": 1796816817.0042205,
   "n": 1,
   "mediaan": 100.0
  },
  "vinted|driver|ping": {
-  "ts": 1796556597.8071902,
-  "n": 44,
-  "mediaan": 79.5
+  "ts": 1796816818.785756,
+  "n": 39,
+  "mediaan": 79.0
  },
  "driver|callaway|bigbertha": {
   "ts": 1796737537.8594072,
@@ -465,14 +465,14 @@
   "mediaan": 70.0
  },
  "horloge|garmin|s60": {
-  "ts": 1796048161.1833751,
-  "n": 2,
-  "mediaan": 175.0
+  "ts": 1796816822.5765233,
+  "n": 1,
+  "mediaan": 120.0
  },
  "vinted|horloge|garmin|s60": {
-  "ts": 1796048164.201271,
-  "n": 10,
-  "mediaan": 167.5
+  "ts": 1796816824.227271,
+  "n": 11,
+  "mediaan": 135.0
  },
  "fairway|taylormade|sim": {
   "ts": 1796123090.9278746,
