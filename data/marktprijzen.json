@@ -30,7 +30,7 @@
   "mediaan": null
  },
  "horloge|garmin": {
-  "ts": 1796585695.4225893,
+  "ts": 1796854723.9777794,
   "n": 11,
   "mediaan": 120.0
  },
@@ -1470,14 +1470,14 @@
   "mediaan": null
  },
  "tas|cobra|king": {
-  "ts": 1796470504.0036895,
+  "ts": 1796854719.121876,
   "n": 0,
   "mediaan": null
  },
  "vinted|tas|cobra|king": {
-  "ts": 1796470505.4191704,
-  "n": 3,
-  "mediaan": 30.0
+  "ts": 1796854720.5645351,
+  "n": 4,
+  "mediaan": 47.5
  },
  "set|scotty cameron|m4": {
   "ts": 1796478605.6830158,
