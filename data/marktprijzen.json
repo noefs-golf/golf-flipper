@@ -340,7 +340,7 @@
   "mediaan": null
  },
  "fairway|taylormade": {
-  "ts": 1796397325.0445023,
+  "ts": 1796829108.187554,
   "n": 5,
   "mediaan": 75.0
  },
@@ -350,9 +350,9 @@
   "mediaan": 97.5
  },
  "vinted|fairway|taylormade": {
-  "ts": 1796397326.5860786,
-  "n": 26,
-  "mediaan": 59.5
+  "ts": 1796829110.081157,
+  "n": 27,
+  "mediaan": 60.0
  },
  "vinted|driver|taylormade": {
   "ts": 1796661604.7846408,
@@ -360,14 +360,14 @@
   "mediaan": 94.5
  },
  "fairway|callaway|bigbertha": {
-  "ts": 1795876477.8602116,
+  "ts": 1796829113.6814442,
   "n": 0,
   "mediaan": null
  },
  "vinted|fairway|callaway|bigbertha": {
-  "ts": 1795876479.3508227,
-  "n": 1,
-  "mediaan": 59.0
+  "ts": 1796829115.2759528,
+  "n": 0,
+  "mediaan": null
  },
  "putter|srixon": {
   "ts": 1794947319.9172711,
@@ -415,14 +415,14 @@
   "mediaan": 64.99
  },
  "putter|cleveland": {
-  "ts": 1796335139.210065,
-  "n": 0,
-  "mediaan": null
+  "ts": 1796829096.9827852,
+  "n": 1,
+  "mediaan": 175.0
  },
  "vinted|putter|cleveland": {
-  "ts": 1796335140.6276696,
-  "n": 28,
-  "mediaan": 69.0
+  "ts": 1796829099.037387,
+  "n": 31,
+  "mediaan": 75.0
  },
  "horloge|garmin|s40": {
   "ts": 1796553162.4944456,
@@ -1090,12 +1090,12 @@
   "mediaan": null
  },
  "tas|taylormade|burner": {
-  "ts": 1795591593.14972,
+  "ts": 1796829103.1880975,
   "n": 0,
   "mediaan": null
  },
  "vinted|tas|taylormade|burner": {
-  "ts": 1795591594.4794343,
+  "ts": 1796829104.4392447,
   "n": 0,
   "mediaan": null
  },
