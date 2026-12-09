@@ -1,13 +1,13 @@
 {
  "tas|callaway": {
-  "ts": 1796478608.3071501,
+  "ts": 1796802883.4801657,
   "n": 10,
   "mediaan": 35.0
  },
  "vinted|tas|callaway": {
-  "ts": 1796478610.281756,
-  "n": 22,
-  "mediaan": 77.5
+  "ts": 1796802884.708725,
+  "n": 28,
+  "mediaan": 82.5
  },
  "vinted|putter|scotty cameron": {
   "ts": 1796629348.5432303,
@@ -175,7 +175,7 @@
   "mediaan": null
  },
  "ijzers|cobra": {
-  "ts": 1796161199.0973012,
+  "ts": 1796802889.4985926,
   "n": 0,
   "mediaan": null
  },
@@ -185,28 +185,28 @@
   "mediaan": null
  },
  "vinted|ijzers|cobra": {
-  "ts": 1796161201.7233562,
+  "ts": 1796802890.8011973,
   "n": 1,
   "mediaan": 25.0
  },
  "wedge|cleveland": {
-  "ts": 1796409378.7145493,
+  "ts": 1796802873.944383,
   "n": 9,
   "mediaan": 65.0
  },
  "vinted|wedge|cleveland": {
-  "ts": 1796409380.3986595,
-  "n": 85,
+  "ts": 1796802875.4129305,
+  "n": 83,
   "mediaan": 50.0
  },
  "hybride|ping": {
-  "ts": 1796068519.2457693,
+  "ts": 1796802878.7955482,
   "n": 3,
   "mediaan": 110.0
  },
  "vinted|hybride|ping": {
-  "ts": 1796068520.579938,
-  "n": 28,
+  "ts": 1796802880.1033602,
+  "n": 24,
   "mediaan": 82.5
  },
  "wedge|ping|g410": {
@@ -215,7 +215,7 @@
   "mediaan": null
  },
  "wedge|ping": {
-  "ts": 1796509539.0149639,
+  "ts": 1796802894.2959225,
   "n": 1,
   "mediaan": 30.0
  },
@@ -225,9 +225,9 @@
   "mediaan": 80.0
  },
  "vinted|wedge|ping": {
-  "ts": 1796509540.8115659,
+  "ts": 1796802895.483125,
   "n": 47,
-  "mediaan": 58.0
+  "mediaan": 57.0
  },
  "driver|callaway|epic": {
   "ts": 1796130994.1458895,
@@ -610,7 +610,7 @@
   "mediaan": 225.0
  },
  "trolley|titleist": {
-  "ts": 1796481416.7307608,
+  "ts": 1796802888.3007429,
   "n": 1,
   "mediaan": 30.0
  },
