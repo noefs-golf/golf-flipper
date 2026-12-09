@@ -105,9 +105,9 @@
   "mediaan": 115.0
  },
  "vinted|putter|odyssey": {
-  "ts": 1796556605.8083353,
-  "n": 56,
-  "mediaan": 82.5
+  "ts": 1796835727.0198214,
+  "n": 63,
+  "mediaan": 110.0
  },
  "tas|taylormade": {
   "ts": 1796640231.0396452,
@@ -245,7 +245,7 @@
   "mediaan": 450.0
  },
  "ijzers|callaway": {
-  "ts": 1796304847.7668672,
+  "ts": 1796835730.6845622,
   "n": 6,
   "mediaan": 215.0
  },
@@ -255,9 +255,9 @@
   "mediaan": 600.0
  },
  "vinted|ijzers|callaway": {
-  "ts": 1796304849.3287065,
-  "n": 4,
-  "mediaan": 505.0
+  "ts": 1796835732.7993574,
+  "n": 6,
+  "mediaan": 329.5
  },
  "hybride|taylormade|sim2": {
   "ts": 1794939037.3321655,
@@ -930,14 +930,14 @@
   "mediaan": 50.0
  },
  "tas|big max": {
-  "ts": 1795959959.4556491,
-  "n": 2,
+  "ts": 1796835736.567317,
+  "n": 6,
   "mediaan": 57.5
  },
  "vinted|tas|big max": {
-  "ts": 1795959960.8350482,
-  "n": 4,
-  "mediaan": 46.5
+  "ts": 1796835737.889677,
+  "n": 6,
+  "mediaan": 67.5
  },
  "fairway|taylormade|rbz": {
   "ts": 1795547018.6305723,
@@ -1280,7 +1280,7 @@
   "mediaan": null
  },
  "vinted|afstandsmeter|garmin": {
-  "ts": 1796466972.0675309,
+  "ts": 1796835742.4666462,
   "n": 0,
   "mediaan": null
  },
