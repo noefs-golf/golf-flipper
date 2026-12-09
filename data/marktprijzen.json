@@ -25,7 +25,7 @@
   "mediaan": 69.0
  },
  "horloge|garmin|s20": {
-  "ts": 1795800848.7784393,
+  "ts": 1796821879.0097208,
   "n": 0,
   "mediaan": null
  },
@@ -35,9 +35,9 @@
   "mediaan": 120.0
  },
  "vinted|horloge|garmin|s20": {
-  "ts": 1795800850.17857,
+  "ts": 1796821880.6174297,
   "n": 19,
-  "mediaan": 79.0
+  "mediaan": 65.0
  },
  "horloge|garmin|s70": {
   "ts": 1796647798.4414787,
@@ -50,23 +50,23 @@
   "mediaan": 409.5
  },
  "horloge|garmin|s62": {
-  "ts": 1796506079.313411,
+  "ts": 1796821888.9641147,
   "n": 2,
   "mediaan": 275.0
  },
  "vinted|horloge|garmin|s62": {
-  "ts": 1796506080.8037798,
+  "ts": 1796821890.297082,
   "n": 18,
   "mediaan": 250.0
  },
  "hybride|callaway": {
-  "ts": 1796161193.812226,
+  "ts": 1796821893.8592489,
   "n": 13,
   "mediaan": 65.0
  },
  "vinted|hybride|callaway": {
-  "ts": 1796161195.3186653,
-  "n": 57,
+  "ts": 1796821895.2471237,
+  "n": 64,
   "mediaan": 90.0
  },
  "wedge|callaway": {
@@ -100,7 +100,7 @@
   "mediaan": 75.0
  },
  "putter|odyssey": {
-  "ts": 1796556603.414225,
+  "ts": 1796821867.1279962,
   "n": 20,
   "mediaan": 115.0
  },
@@ -505,14 +505,14 @@
   "mediaan": 75.0
  },
  "horloge|garmin|s12": {
-  "ts": 1796321190.0966978,
+  "ts": 1796821874.0176663,
   "n": 1,
   "mediaan": 119.99
  },
  "vinted|horloge|garmin|s12": {
-  "ts": 1796321192.1492012,
+  "ts": 1796821875.529598,
   "n": 24,
-  "mediaan": 102.5
+  "mediaan": 100.0
  },
  "fairway|taylormade|stealth": {
   "ts": 1795982399.6838958,
@@ -640,14 +640,14 @@
   "mediaan": 80.0
  },
  "horloge|garmin|s42": {
-  "ts": 1796304857.9975107,
+  "ts": 1796821884.1813688,
   "n": 1,
   "mediaan": 225.0
  },
  "vinted|horloge|garmin|s42": {
-  "ts": 1796304859.421124,
+  "ts": 1796821885.4816756,
   "n": 10,
-  "mediaan": 155.0
+  "mediaan": 160.0
  },
  "vinted|driver|mizuno": {
   "ts": 1796466968.1472523,
@@ -1435,14 +1435,14 @@
   "mediaan": null
  },
  "putter|odyssey|jailbird": {
-  "ts": 1796328099.2294712,
+  "ts": 1796821867.1279962,
   "n": 1,
   "mediaan": 150.0
  },
  "vinted|putter|odyssey|jailbird": {
-  "ts": 1796328100.771098,
-  "n": 7,
-  "mediaan": 220.0
+  "ts": 1796821870.564111,
+  "n": 6,
+  "mediaan": 200.0
  },
  "wedge|taylormade|m4": {
   "ts": 1796383451.0345259,
