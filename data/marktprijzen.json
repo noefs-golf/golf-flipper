@@ -10,9 +10,9 @@
   "mediaan": 82.5
  },
  "vinted|putter|scotty cameron": {
-  "ts": 1796629348.5432303,
-  "n": 54,
-  "mediaan": 222.5
+  "ts": 1796917915.1398404,
+  "n": 50,
+  "mediaan": 225.0
  },
  "putter|mizuno": {
   "ts": 1796401703.0153308,
@@ -280,7 +280,7 @@
   "mediaan": null
  },
  "fairway|callaway": {
-  "ts": 1796629338.3098762,
+  "ts": 1796917919.0167632,
   "n": 8,
   "mediaan": 62.5
  },
@@ -290,9 +290,9 @@
   "mediaan": null
  },
  "vinted|fairway|callaway": {
-  "ts": 1796629341.7108653,
-  "n": 36,
-  "mediaan": 42.25
+  "ts": 1796917921.1101055,
+  "n": 37,
+  "mediaan": 42.5
  },
  "driver|taylormade|qi10": {
   "ts": 1794943835.129489,
@@ -495,13 +495,13 @@
   "mediaan": 120.0
  },
  "tas|titleist": {
-  "ts": 1796647793.5870054,
+  "ts": 1796917925.0191727,
   "n": 1,
   "mediaan": 120.0
  },
  "vinted|tas|titleist": {
-  "ts": 1796647794.8664298,
-  "n": 35,
+  "ts": 1796917926.2681189,
+  "n": 34,
   "mediaan": 75.0
  },
  "horloge|garmin|s12": {
