@@ -455,13 +455,13 @@
   "mediaan": 185.0
  },
  "fairway|titleist": {
-  "ts": 1796131004.750112,
+  "ts": 1796897483.1224117,
   "n": 1,
   "mediaan": 85.0
  },
  "vinted|fairway|titleist": {
-  "ts": 1796131006.169818,
-  "n": 9,
+  "ts": 1796897484.4501374,
+  "n": 7,
   "mediaan": 70.0
  },
  "horloge|garmin|s60": {
@@ -615,14 +615,14 @@
   "mediaan": 30.0
  },
  "tas|ping": {
-  "ts": 1796629352.180143,
+  "ts": 1796897473.027813,
   "n": 1,
   "mediaan": 80.0
  },
  "vinted|tas|ping": {
-  "ts": 1796629353.4853895,
-  "n": 17,
-  "mediaan": 75.0
+  "ts": 1796897474.7741818,
+  "n": 20,
+  "mediaan": 87.0
  },
  "driver|taylormade|m2": {
   "ts": 1795017872.4516087,
@@ -1571,6 +1571,16 @@
  },
  "vinted|ijzers|ping|g400": {
   "ts": 1796761864.0019262,
+  "n": 0,
+  "mediaan": null
+ },
+ "fairway|taylormade|simmax": {
+  "ts": 1796897478.183342,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|fairway|taylormade|simmax": {
+  "ts": 1796897479.4157405,
   "n": 0,
   "mediaan": null
  }
