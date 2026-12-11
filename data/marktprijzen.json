@@ -95,9 +95,9 @@
   "mediaan": 170.0
  },
  "vinted|driver|callaway": {
-  "ts": 1796737539.1640968,
-  "n": 59,
-  "mediaan": 75.0
+  "ts": 1797018846.260032,
+  "n": 60,
+  "mediaan": 92.5
  },
  "putter|odyssey": {
   "ts": 1796821867.1279962,
@@ -140,7 +140,7 @@
   "mediaan": null
  },
  "driver|taylormade": {
-  "ts": 1796661603.1400802,
+  "ts": 1797018853.7792969,
   "n": 6,
   "mediaan": 165.0
  },
@@ -265,7 +265,7 @@
   "mediaan": null
  },
  "hybride|taylormade": {
-  "ts": 1796714759.2747827,
+  "ts": 1797018861.1217563,
   "n": 3,
   "mediaan": 110.0
  },
@@ -315,14 +315,14 @@
   "mediaan": 79.0
  },
  "driver|callaway|bigbertha": {
-  "ts": 1796737537.8594072,
+  "ts": 1797018845.0029542,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|callaway|bigbertha": {
-  "ts": 1796737539.1640968,
-  "n": 3,
-  "mediaan": 24.9
+  "ts": 1797018846.260032,
+  "n": 2,
+  "mediaan": 28.0
  },
  "putter|ping": {
   "ts": 1796904121.0633945,
@@ -555,9 +555,9 @@
   "mediaan": 1095.0
  },
  "vinted|hybride|taylormade": {
-  "ts": 1796714760.6342518,
-  "n": 61,
-  "mediaan": 79.0
+  "ts": 1797018862.429058,
+  "n": 65,
+  "mediaan": 70.0
  },
  "set|taylormade": {
   "ts": 1796982942.4805982,
@@ -675,12 +675,12 @@
   "mediaan": 145.0
  },
  "ijzers|titleist": {
-  "ts": 1795972444.96517,
-  "n": 2,
-  "mediaan": 375.0
+  "ts": 1797018866.1083362,
+  "n": 3,
+  "mediaan": 275.0
  },
  "vinted|ijzers|titleist": {
-  "ts": 1795972446.349739,
+  "ts": 1797018868.0141256,
   "n": 1,
   "mediaan": 1145.0
  },
@@ -1020,14 +1020,14 @@
   "mediaan": 6.0
  },
  "driver|taylormade|burner": {
-  "ts": 1796341986.1753607,
+  "ts": 1797018853.7792969,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|taylormade|burner": {
-  "ts": 1796341987.4932446,
-  "n": 19,
-  "mediaan": 50.0
+  "ts": 1797018856.9359612,
+  "n": 17,
+  "mediaan": 49.95
  },
  "trolley|mizuno": {
   "ts": 1795854474.2932117,
