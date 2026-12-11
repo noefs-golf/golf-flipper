@@ -560,9 +560,9 @@
   "mediaan": 79.0
  },
  "set|taylormade": {
-  "ts": 1796541447.2377644,
-  "n": 5,
-  "mediaan": 269.0
+  "ts": 1796982942.4805982,
+  "n": 6,
+  "mediaan": 309.5
  },
  "ijzers|srixon|zx7": {
   "ts": 1795010621.4520917,
@@ -1120,14 +1120,14 @@
   "mediaan": 75.0
  },
  "tas|mizuno": {
-  "ts": 1796640216.1787593,
-  "n": 0,
-  "mediaan": null
+  "ts": 1796982945.3251948,
+  "n": 1,
+  "mediaan": 50.0
  },
  "vinted|tas|mizuno": {
-  "ts": 1796640217.6630497,
-  "n": 18,
-  "mediaan": 75.5
+  "ts": 1796982946.5571175,
+  "n": 19,
+  "mediaan": 76.0
  },
  "trolley|clicgear": {
   "ts": 1795596732.953848,
@@ -1220,7 +1220,7 @@
   "mediaan": null
  },
  "set|taylormade|qi10": {
-  "ts": 1795769352.7796803,
+  "ts": 1796982942.4805982,
   "n": 0,
   "mediaan": null
  },
