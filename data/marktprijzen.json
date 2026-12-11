@@ -865,12 +865,12 @@
   "mediaan": null
  },
  "fairway|taylormade|burner": {
-  "ts": 1795677898.7897484,
+  "ts": 1797012841.465386,
   "n": 1,
   "mediaan": 75.0
  },
  "vinted|fairway|taylormade|burner": {
-  "ts": 1795677900.3884623,
+  "ts": 1797012842.9043705,
   "n": 4,
   "mediaan": 54.5
  },
@@ -1445,14 +1445,14 @@
   "mediaan": 200.0
  },
  "wedge|taylormade|m4": {
-  "ts": 1796383451.0345259,
+  "ts": 1797012836.4369383,
   "n": 0,
   "mediaan": null
  },
  "vinted|wedge|taylormade|m4": {
-  "ts": 1796383454.1958082,
+  "ts": 1797012838.0293303,
   "n": 2,
-  "mediaan": 52.0
+  "mediaan": 57.5
  },
  "hybride|taylormade|sldr": {
   "ts": 1796383461.2044017,
