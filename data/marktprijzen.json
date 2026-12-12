@@ -100,8 +100,8 @@
   "mediaan": 92.5
  },
  "putter|odyssey": {
-  "ts": 1796821867.1279962,
-  "n": 20,
+  "ts": 1797081897.1658766,
+  "n": 22,
   "mediaan": 115.0
  },
  "vinted|putter|odyssey": {
@@ -355,9 +355,9 @@
   "mediaan": 60.0
  },
  "vinted|driver|taylormade": {
-  "ts": 1796661604.7846408,
-  "n": 44,
-  "mediaan": 94.5
+  "ts": 1797081888.091951,
+  "n": 45,
+  "mediaan": 101.0
  },
  "fairway|callaway|bigbertha": {
   "ts": 1796829113.6814442,
@@ -1195,12 +1195,12 @@
   "mediaan": 95.0
  },
  "hybride|taylormade|burner": {
-  "ts": 1796585700.7818973,
+  "ts": 1797081892.005754,
   "n": 0,
   "mediaan": null
  },
  "vinted|hybride|taylormade|burner": {
-  "ts": 1796585702.2690084,
+  "ts": 1797081893.4971614,
   "n": 3,
   "mediaan": 60.0
  },
@@ -1465,7 +1465,7 @@
   "mediaan": 45.0
  },
  "vinted|afstandsmeter|garmin|g30": {
-  "ts": 1796466972.0675309,
+  "ts": 1797081898.6338894,
   "n": 0,
   "mediaan": null
  },
@@ -1593,5 +1593,15 @@
   "ts": 1796904113.7287786,
   "n": 1,
   "mediaan": 80.0
+ },
+ "afstandsmeter|callaway": {
+  "ts": 1797081902.328122,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|afstandsmeter|callaway": {
+  "ts": 1797081903.6081483,
+  "n": 0,
+  "mediaan": null
  }
 }
