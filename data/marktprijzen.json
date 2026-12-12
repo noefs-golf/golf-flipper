@@ -160,14 +160,14 @@
   "mediaan": 82.5
  },
  "putter|cobra": {
-  "ts": 1796420405.7072465,
-  "n": 2,
-  "mediaan": 150.0
+  "ts": 1797112487.8866599,
+  "n": 1,
+  "mediaan": 200.0
  },
  "vinted|putter|cobra": {
-  "ts": 1796420407.3299413,
-  "n": 25,
-  "mediaan": 120.0
+  "ts": 1797112489.3743076,
+  "n": 27,
+  "mediaan": 99.99
  },
  "ijzers|cobra|king": {
   "ts": 1796161199.0973012,
@@ -405,7 +405,7 @@
   "mediaan": 120.0
  },
  "driver|cobra": {
-  "ts": 1796745235.8946915,
+  "ts": 1797112480.898208,
   "n": 6,
   "mediaan": 130.0
  },
@@ -1155,14 +1155,14 @@
   "mediaan": null
  },
  "driver|cobra|king": {
-  "ts": 1796341991.1078331,
+  "ts": 1797112480.898208,
   "n": 3,
   "mediaan": 30.0
  },
  "vinted|driver|cobra|king": {
-  "ts": 1796341993.8149755,
-  "n": 33,
-  "mediaan": 40.0
+  "ts": 1797112484.2795684,
+  "n": 32,
+  "mediaan": 50.0
  },
  "driver|taylormade|stealth": {
   "ts": 1795608504.912245,
