@@ -305,14 +305,14 @@
   "mediaan": 300.0
  },
  "driver|ping": {
-  "ts": 1796816817.0042205,
+  "ts": 1797094373.2875476,
   "n": 1,
   "mediaan": 100.0
  },
  "vinted|driver|ping": {
-  "ts": 1796816818.785756,
-  "n": 39,
-  "mediaan": 79.0
+  "ts": 1797094376.5096412,
+  "n": 43,
+  "mediaan": 75.0
  },
  "driver|callaway|bigbertha": {
   "ts": 1797018845.0029542,
@@ -780,14 +780,14 @@
   "mediaan": 48.0
  },
  "putter|callaway": {
-  "ts": 1796652941.11603,
+  "ts": 1797094387.2368321,
   "n": 3,
   "mediaan": 150.0
  },
  "vinted|putter|callaway": {
-  "ts": 1796652942.9424455,
-  "n": 21,
-  "mediaan": 59.0
+  "ts": 1797094388.7692177,
+  "n": 24,
+  "mediaan": 57.0
  },
  "ijzers|callaway|bigbertha": {
   "ts": 1796840781.8739874,
@@ -955,14 +955,14 @@
   "mediaan": null
  },
  "driver|ping|g30": {
-  "ts": 1795278325.6230354,
+  "ts": 1797094373.2875476,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|ping|g30": {
-  "ts": 1795278326.9557307,
+  "ts": 1797094376.5096412,
   "n": 2,
-  "mediaan": 140.0
+  "mediaan": 132.5
  },
  "trolley|big max": {
   "ts": 1796989259.4026954,
@@ -1110,14 +1110,14 @@
   "mediaan": null
  },
  "tas|cobra": {
-  "ts": 1796675847.1329315,
+  "ts": 1797094392.4067953,
   "n": 0,
   "mediaan": null
  },
  "vinted|tas|cobra": {
-  "ts": 1796675848.9419343,
-  "n": 23,
-  "mediaan": 75.0
+  "ts": 1797094394.8916035,
+  "n": 21,
+  "mediaan": 69.0
  },
  "tas|mizuno": {
   "ts": 1796982945.3251948,
@@ -1225,9 +1225,9 @@
   "mediaan": null
  },
  "set|ping": {
-  "ts": 1795779819.2013497,
+  "ts": 1797094383.694845,
   "n": 3,
-  "mediaan": 400.0
+  "mediaan": 335.0
  },
  "tas|srixon": {
   "ts": 1796904135.4245684,
@@ -1601,6 +1601,21 @@
  },
  "vinted|afstandsmeter|callaway": {
   "ts": 1797081903.6081483,
+  "n": 0,
+  "mediaan": null
+ },
+ "set|ping|g410": {
+  "ts": 1797094383.694845,
+  "n": 0,
+  "mediaan": null
+ },
+ "tas|cobra|ltdx": {
+  "ts": 1797094392.4067953,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|tas|cobra|ltdx": {
+  "ts": 1797094394.8916035,
   "n": 0,
   "mediaan": null
  }
