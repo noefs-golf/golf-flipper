@@ -435,9 +435,9 @@
   "mediaan": 100.0
  },
  "vinted|horloge|garmin": {
-  "ts": 1796904131.734299,
+  "ts": 1797163995.381862,
   "n": 76,
-  "mediaan": 109.75
+  "mediaan": 117.5
  },
  "putter|taylormade|spider": {
   "ts": 1794986438.9129994,
@@ -770,12 +770,12 @@
   "mediaan": 70.0
  },
  "ijzers|ping": {
-  "ts": 1796556609.4515243,
-  "n": 1,
-  "mediaan": 95.0
+  "ts": 1797164002.9561505,
+  "n": 2,
+  "mediaan": 372.5
  },
  "vinted|ijzers|ping": {
-  "ts": 1796556611.011037,
+  "ts": 1797164004.3020866,
   "n": 1,
   "mediaan": 48.0
  },
@@ -845,14 +845,14 @@
   "mediaan": 32.45
  },
  "horloge|garmin|s44": {
-  "ts": 1796304863.0328248,
+  "ts": 1797163994.1145856,
   "n": 0,
   "mediaan": null
  },
  "vinted|horloge|garmin|s44": {
-  "ts": 1796304864.3783574,
+  "ts": 1797163995.381862,
   "n": 4,
-  "mediaan": 200.0
+  "mediaan": 232.5
  },
  "tas|callaway|bigbertha": {
   "ts": 1796247571.5505219,
