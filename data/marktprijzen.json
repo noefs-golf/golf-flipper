@@ -200,13 +200,13 @@
   "mediaan": 50.0
  },
  "hybride|ping": {
-  "ts": 1796802878.7955482,
-  "n": 3,
-  "mediaan": 110.0
+  "ts": 1797155553.7291934,
+  "n": 2,
+  "mediaan": 105.0
  },
  "vinted|hybride|ping": {
-  "ts": 1796802880.1033602,
-  "n": 24,
+  "ts": 1797155555.4699676,
+  "n": 26,
   "mediaan": 82.5
  },
  "wedge|ping|g410": {
@@ -820,13 +820,13 @@
   "mediaan": 92.0
  },
  "hybride|titleist": {
-  "ts": 1796840786.6457064,
+  "ts": 1797155548.6517725,
   "n": 3,
   "mediaan": 139.0
  },
  "vinted|hybride|titleist": {
-  "ts": 1796840787.9208045,
-  "n": 36,
+  "ts": 1797155550.1869967,
+  "n": 37,
   "mediaan": 90.0
  },
  "set|cobra": {
@@ -1205,14 +1205,14 @@
   "mediaan": 60.0
  },
  "driver|taylormade|r11": {
-  "ts": 1795718574.9284828,
+  "ts": 1797155543.4904923,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|taylormade|r11": {
-  "ts": 1795718576.1488693,
-  "n": 8,
-  "mediaan": 85.0
+  "ts": 1797155544.9970088,
+  "n": 6,
+  "mediaan": 81.995
  },
  "trolley|callaway": {
   "ts": 1797116790.796909,
