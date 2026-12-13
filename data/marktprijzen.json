@@ -15,14 +15,14 @@
   "mediaan": 225.0
  },
  "putter|mizuno": {
-  "ts": 1796401703.0153308,
+  "ts": 1797148923.672723,
   "n": 1,
   "mediaan": 50.0
  },
  "vinted|putter|mizuno": {
-  "ts": 1796401704.4808125,
-  "n": 21,
-  "mediaan": 69.0
+  "ts": 1797148925.0452187,
+  "n": 19,
+  "mediaan": 64.0
  },
  "horloge|garmin|s20": {
   "ts": 1796821879.0097208,
@@ -125,7 +125,7 @@
   "mediaan": null
  },
  "driver|mizuno": {
-  "ts": 1796859129.7328458,
+  "ts": 1797148918.022012,
   "n": 0,
   "mediaan": null
  },
@@ -215,8 +215,8 @@
   "mediaan": null
  },
  "wedge|ping": {
-  "ts": 1796802894.2959225,
-  "n": 1,
+  "ts": 1797148928.6117437,
+  "n": 2,
   "mediaan": 30.0
  },
  "vinted|wedge|ping|g410": {
@@ -225,9 +225,9 @@
   "mediaan": 80.0
  },
  "vinted|wedge|ping": {
-  "ts": 1796802895.483125,
-  "n": 47,
-  "mediaan": 57.0
+  "ts": 1797148931.3659422,
+  "n": 45,
+  "mediaan": 60.0
  },
  "driver|callaway|epic": {
   "ts": 1796130994.1458895,
@@ -650,8 +650,8 @@
   "mediaan": 160.0
  },
  "vinted|driver|mizuno": {
-  "ts": 1796859131.1182146,
-  "n": 27,
+  "ts": 1797148920.0792575,
+  "n": 31,
   "mediaan": 65.0
  },
  "wedge|mizuno": {
