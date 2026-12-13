@@ -190,13 +190,13 @@
   "mediaan": 25.0
  },
  "wedge|cleveland": {
-  "ts": 1796802873.944383,
+  "ts": 1797173951.707649,
   "n": 9,
   "mediaan": 65.0
  },
  "vinted|wedge|cleveland": {
-  "ts": 1796802875.4129305,
-  "n": 83,
+  "ts": 1797173953.194003,
+  "n": 77,
   "mediaan": 50.0
  },
  "hybride|ping": {
@@ -325,14 +325,14 @@
   "mediaan": 28.0
  },
  "putter|ping": {
-  "ts": 1796904121.0633945,
+  "ts": 1797173956.7304647,
   "n": 12,
   "mediaan": 67.5
  },
  "vinted|putter|ping": {
-  "ts": 1796904122.832314,
-  "n": 67,
-  "mediaan": 55.0
+  "ts": 1797173958.1562788,
+  "n": 69,
+  "mediaan": 50.0
  },
  "fairway|taylormade|m6": {
   "ts": 1794943855.9102674,
