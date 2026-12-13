@@ -30,7 +30,7 @@
   "mediaan": null
  },
  "horloge|garmin": {
-  "ts": 1796854723.9777794,
+  "ts": 1797160094.7586284,
   "n": 11,
   "mediaan": 120.0
  },
@@ -50,12 +50,12 @@
   "mediaan": 420.0
  },
  "horloge|garmin|s62": {
-  "ts": 1796821888.9641147,
+  "ts": 1797160094.7586284,
   "n": 2,
   "mediaan": 275.0
  },
  "vinted|horloge|garmin|s62": {
-  "ts": 1796821890.297082,
+  "ts": 1797160098.2891967,
   "n": 18,
   "mediaan": 250.0
  },
@@ -340,7 +340,7 @@
   "mediaan": null
  },
  "fairway|taylormade": {
-  "ts": 1796829108.187554,
+  "ts": 1797160101.904276,
   "n": 5,
   "mediaan": 75.0
  },
@@ -350,9 +350,9 @@
   "mediaan": 97.5
  },
  "vinted|fairway|taylormade": {
-  "ts": 1796829110.081157,
-  "n": 27,
-  "mediaan": 60.0
+  "ts": 1797160103.281242,
+  "n": 25,
+  "mediaan": 75.0
  },
  "vinted|driver|taylormade": {
   "ts": 1797081888.091951,
