@@ -585,8 +585,8 @@
   "mediaan": null
  },
  "set|callaway": {
-  "ts": 1796889612.8823605,
-  "n": 4,
+  "ts": 1797170005.2765164,
+  "n": 6,
   "mediaan": 750.0
  },
  "wedge|taylormade": {
@@ -1616,6 +1616,11 @@
  },
  "vinted|tas|cobra|ltdx": {
   "ts": 1797094394.8916035,
+  "n": 0,
+  "mediaan": null
+ },
+ "set|callaway|bigbertha": {
+  "ts": 1797170007.1013632,
   "n": 0,
   "mediaan": null
  }
