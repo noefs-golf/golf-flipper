@@ -95,9 +95,9 @@
   "mediaan": 170.0
  },
  "vinted|driver|callaway": {
-  "ts": 1797018846.260032,
-  "n": 60,
-  "mediaan": 92.5
+  "ts": 1797297970.8345804,
+  "n": 64,
+  "mediaan": 88.0
  },
  "putter|odyssey": {
   "ts": 1797081897.1658766,
@@ -140,7 +140,7 @@
   "mediaan": null
  },
  "driver|taylormade": {
-  "ts": 1797018853.7792969,
+  "ts": 1797297963.2467568,
   "n": 6,
   "mediaan": 165.0
  },
@@ -240,9 +240,9 @@
   "mediaan": 160.0
  },
  "ijzers|callaway|apex": {
-  "ts": 1794939024.4668894,
-  "n": 2,
-  "mediaan": 450.0
+  "ts": 1797297992.0932121,
+  "n": 1,
+  "mediaan": 280.0
  },
  "ijzers|callaway": {
   "ts": 1797226794.8968701,
@@ -250,7 +250,7 @@
   "mediaan": 180.0
  },
  "vinted|ijzers|callaway|apex": {
-  "ts": 1794939030.3826895,
+  "ts": 1797297993.2709594,
   "n": 1,
   "mediaan": 600.0
  },
@@ -315,12 +315,12 @@
   "mediaan": 75.0
  },
  "driver|callaway|bigbertha": {
-  "ts": 1797018845.0029542,
+  "ts": 1797297969.6456578,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|callaway|bigbertha": {
-  "ts": 1797018846.260032,
+  "ts": 1797297970.8345804,
   "n": 2,
   "mediaan": 28.0
  },
@@ -415,14 +415,14 @@
   "mediaan": 84.5
  },
  "putter|cleveland": {
-  "ts": 1796829096.9827852,
-  "n": 1,
-  "mediaan": 175.0
+  "ts": 1797297977.8953524,
+  "n": 2,
+  "mediaan": 97.5
  },
  "vinted|putter|cleveland": {
-  "ts": 1796829099.037387,
-  "n": 31,
-  "mediaan": 75.0
+  "ts": 1797297979.160538,
+  "n": 29,
+  "mediaan": 70.0
  },
  "horloge|garmin|s40": {
   "ts": 1796553162.4944456,
@@ -525,14 +525,14 @@
   "mediaan": 87.0
  },
  "driver|titleist": {
-  "ts": 1796859134.8464518,
+  "ts": 1797297964.7636483,
   "n": 3,
   "mediaan": 170.0
  },
  "vinted|driver|titleist": {
-  "ts": 1796859136.1695337,
-  "n": 60,
-  "mediaan": 200.0
+  "ts": 1797297966.0006096,
+  "n": 58,
+  "mediaan": 225.0
  },
  "ijzers|taylormade": {
   "ts": 1797226809.599257,
@@ -615,14 +615,14 @@
   "mediaan": 30.0
  },
  "tas|ping": {
-  "ts": 1796897473.027813,
+  "ts": 1797298001.3346076,
   "n": 1,
   "mediaan": 80.0
  },
  "vinted|tas|ping": {
-  "ts": 1796897474.7741818,
-  "n": 20,
-  "mediaan": 87.0
+  "ts": 1797298002.5961,
+  "n": 19,
+  "mediaan": 110.0
  },
  "driver|taylormade|m2": {
   "ts": 1795017872.4516087,
@@ -675,12 +675,12 @@
   "mediaan": 145.0
  },
  "ijzers|titleist": {
-  "ts": 1797018866.1083362,
-  "n": 3,
-  "mediaan": 275.0
+  "ts": 1797297996.6632028,
+  "n": 2,
+  "mediaan": 337.5
  },
  "vinted|ijzers|titleist": {
-  "ts": 1797018868.0141256,
+  "ts": 1797297997.9529927,
   "n": 1,
   "mediaan": 1145.0
  },
@@ -755,8 +755,8 @@
   "mediaan": 140.0
  },
  "vinted|putter|scotty cameron|newport": {
-  "ts": 1796657647.204892,
-  "n": 49,
+  "ts": 1797297987.3442135,
+  "n": 40,
   "mediaan": 250.0
  },
  "horloge|garmin|s10": {
@@ -1065,9 +1065,9 @@
   "mediaan": null
  },
  "set|mizuno": {
-  "ts": 1795526548.2655356,
-  "n": 1,
-  "mediaan": 399.0
+  "ts": 1797297990.883933,
+  "n": 2,
+  "mediaan": 289.5
  },
  "hybride|taylormade|sim": {
   "ts": 1795539256.1076522,
@@ -1120,14 +1120,14 @@
   "mediaan": 69.0
  },
  "tas|mizuno": {
-  "ts": 1796982945.3251948,
-  "n": 1,
-  "mediaan": 50.0
+  "ts": 1797298006.072031,
+  "n": 2,
+  "mediaan": 65.0
  },
  "vinted|tas|mizuno": {
-  "ts": 1796982946.5571175,
-  "n": 19,
-  "mediaan": 76.0
+  "ts": 1797298007.2894554,
+  "n": 20,
+  "mediaan": 78.0
  },
  "trolley|clicgear": {
   "ts": 1797000930.5963297,
@@ -1175,14 +1175,14 @@
   "mediaan": 230.0
  },
  "driver|titleist|917": {
-  "ts": 1795608509.809151,
+  "ts": 1797297982.6761312,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|titleist|917": {
-  "ts": 1795608511.0293314,
+  "ts": 1797297983.900334,
   "n": 3,
-  "mediaan": 105.0
+  "mediaan": 100.0
  },
  "tas|ping|g400": {
   "ts": 1795625632.7459805,
@@ -1628,5 +1628,25 @@
   "ts": 1797226788.7541363,
   "n": 0,
   "mediaan": null
+ },
+ "hybride|garmin": {
+  "ts": 1797298010.8118875,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|hybride|garmin": {
+  "ts": 1797298012.0454986,
+  "n": 2,
+  "mediaan": 37.0
+ },
+ "wedge|cobra": {
+  "ts": 1797298015.8067977,
+  "n": 1,
+  "mediaan": 55.0
+ },
+ "vinted|wedge|cobra": {
+  "ts": 1797298017.0319817,
+  "n": 35,
+  "mediaan": 45.0
  }
 }
