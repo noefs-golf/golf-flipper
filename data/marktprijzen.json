@@ -70,13 +70,13 @@
   "mediaan": 89.0
  },
  "wedge|callaway": {
-  "ts": 1797072062.1949015,
+  "ts": 1797463643.360814,
   "n": 4,
   "mediaan": 75.0
  },
  "vinted|wedge|callaway": {
-  "ts": 1797072063.606225,
-  "n": 78,
+  "ts": 1797463644.7166421,
+  "n": 74,
   "mediaan": 60.0
  },
  "wedge|titleist": {
@@ -160,14 +160,14 @@
   "mediaan": 82.5
  },
  "putter|cobra": {
-  "ts": 1797112487.8866599,
+  "ts": 1797463638.1669502,
   "n": 1,
   "mediaan": 200.0
  },
  "vinted|putter|cobra": {
-  "ts": 1797112489.3743076,
-  "n": 27,
-  "mediaan": 99.99
+  "ts": 1797463639.6007965,
+  "n": 25,
+  "mediaan": 139.0
  },
  "ijzers|cobra|king": {
   "ts": 1797387316.8108413,
@@ -800,14 +800,14 @@
   "mediaan": null
  },
  "fairway|ping": {
-  "ts": 1797102992.0137498,
-  "n": 1,
-  "mediaan": 25.0
+  "ts": 1797463648.7211294,
+  "n": 3,
+  "mediaan": 150.0
  },
  "vinted|fairway|ping": {
-  "ts": 1797102993.29362,
+  "ts": 1797463650.033523,
   "n": 6,
-  "mediaan": 66.0
+  "mediaan": 26.5
  },
  "fairway|callaway|mavrik": {
   "ts": 1795105768.4643698,
