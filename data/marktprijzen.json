@@ -1,13 +1,13 @@
 {
  "tas|callaway": {
-  "ts": 1797102986.5110574,
+  "ts": 1797387311.9971752,
   "n": 10,
-  "mediaan": 35.0
+  "mediaan": 40.0
  },
  "vinted|tas|callaway": {
-  "ts": 1797102987.977026,
-  "n": 25,
-  "mediaan": 85.0
+  "ts": 1797387313.2243774,
+  "n": 24,
+  "mediaan": 82.5
  },
  "vinted|putter|scotty cameron": {
   "ts": 1797226805.6575644,
@@ -60,13 +60,13 @@
   "mediaan": 250.0
  },
  "hybride|callaway": {
-  "ts": 1797087057.2014527,
-  "n": 13,
+  "ts": 1797387346.9015396,
+  "n": 14,
   "mediaan": 65.0
  },
  "vinted|hybride|callaway": {
-  "ts": 1797087058.7302759,
-  "n": 65,
+  "ts": 1797387348.3405328,
+  "n": 63,
   "mediaan": 89.0
  },
  "wedge|callaway": {
@@ -170,22 +170,22 @@
   "mediaan": 99.99
  },
  "ijzers|cobra|king": {
-  "ts": 1796161199.0973012,
+  "ts": 1797387316.8108413,
   "n": 0,
   "mediaan": null
  },
  "ijzers|cobra": {
-  "ts": 1796802889.4985926,
+  "ts": 1797387316.8108413,
   "n": 0,
   "mediaan": null
  },
  "vinted|ijzers|cobra|king": {
-  "ts": 1796161201.7233562,
+  "ts": 1797387319.42271,
   "n": 0,
   "mediaan": null
  },
  "vinted|ijzers|cobra": {
-  "ts": 1796802890.8011973,
+  "ts": 1797387319.42271,
   "n": 1,
   "mediaan": 25.0
  },
@@ -355,9 +355,9 @@
   "mediaan": 75.0
  },
  "vinted|driver|taylormade": {
-  "ts": 1797081888.091951,
-  "n": 45,
-  "mediaan": 101.0
+  "ts": 1797387296.2760386,
+  "n": 50,
+  "mediaan": 99.0
  },
  "fairway|callaway|bigbertha": {
   "ts": 1796829113.6814442,
@@ -380,13 +380,13 @@
   "mediaan": 57.0
  },
  "driver|srixon": {
-  "ts": 1796643986.9507406,
+  "ts": 1797387300.063152,
   "n": 0,
   "mediaan": null
  },
  "vinted|driver|srixon": {
-  "ts": 1796643988.2131193,
-  "n": 20,
+  "ts": 1797387301.269217,
+  "n": 22,
   "mediaan": 109.95
  },
  "driver|cleveland|launcher": {
@@ -445,7 +445,7 @@
   "mediaan": 159.0
  },
  "putter|taylormade": {
-  "ts": 1796939017.2521515,
+  "ts": 1797387306.7909384,
   "n": 2,
   "mediaan": 152.0
  },
@@ -560,8 +560,8 @@
   "mediaan": 70.0
  },
  "set|taylormade": {
-  "ts": 1796982942.4805982,
-  "n": 6,
+  "ts": 1797387339.5812776,
+  "n": 4,
   "mediaan": 309.5
  },
  "ijzers|srixon|zx7": {
@@ -635,9 +635,9 @@
   "mediaan": 150.0
  },
  "vinted|putter|taylormade": {
-  "ts": 1796939018.7786946,
-  "n": 40,
-  "mediaan": 79.5
+  "ts": 1797387308.3941035,
+  "n": 36,
+  "mediaan": 77.5
  },
  "horloge|garmin|s42": {
   "ts": 1797226827.0625153,
@@ -940,17 +940,17 @@
   "mediaan": 67.5
  },
  "fairway|taylormade|rbz": {
-  "ts": 1795547018.6305723,
+  "ts": 1797387342.0834017,
   "n": 0,
   "mediaan": null
  },
  "vinted|fairway|taylormade|rbz": {
-  "ts": 1795547021.5937917,
+  "ts": 1797387343.2748525,
   "n": 1,
   "mediaan": 39.0
  },
  "set|taylormade|simmax": {
-  "ts": 1795278322.7830317,
+  "ts": 1797387339.5812776,
   "n": 0,
   "mediaan": null
  },
@@ -1010,12 +1010,12 @@
   "mediaan": null
  },
  "ijzers|cleveland": {
-  "ts": 1796139393.716452,
-  "n": 1,
-  "mediaan": 275.0
+  "ts": 1797387326.3615339,
+  "n": 0,
+  "mediaan": null
  },
  "vinted|ijzers|cleveland": {
-  "ts": 1796139395.2159271,
+  "ts": 1797387327.7047806,
   "n": 1,
   "mediaan": 6.0
  },
@@ -1280,7 +1280,7 @@
   "mediaan": null
  },
  "vinted|afstandsmeter|garmin": {
-  "ts": 1796835742.4666462,
+  "ts": 1797387335.8291545,
   "n": 0,
   "mediaan": null
  },
@@ -1310,7 +1310,7 @@
   "mediaan": 75.0
  },
  "trolley|cobra": {
-  "ts": 1796556601.6462889,
+  "ts": 1797387305.4955523,
   "n": 0,
   "mediaan": null
  },
@@ -1365,14 +1365,14 @@
   "mediaan": null
  },
  "hybride|mizuno": {
-  "ts": 1796737532.5757997,
+  "ts": 1797387331.0869737,
   "n": 1,
   "mediaan": 90.0
  },
  "vinted|hybride|mizuno": {
-  "ts": 1796737533.975973,
-  "n": 43,
-  "mediaan": 30.0
+  "ts": 1797387332.2951202,
+  "n": 44,
+  "mediaan": 32.5
  },
  "hybride|callaway|aismoke": {
   "ts": 1796217260.643428,
@@ -1648,5 +1648,20 @@
   "ts": 1797298017.0319817,
   "n": 35,
   "mediaan": 45.0
+ },
+ "set|pxg": {
+  "ts": 1797387294.8523507,
+  "n": 0,
+  "mediaan": null
+ },
+ "wedge|ping|stealth": {
+  "ts": 1797387352.5325158,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|wedge|ping|stealth": {
+  "ts": 1797387353.8391504,
+  "n": 1,
+  "mediaan": 50.0
  }
 }
