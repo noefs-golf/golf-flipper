@@ -10,9 +10,9 @@
   "mediaan": 82.5
  },
  "vinted|putter|scotty cameron": {
-  "ts": 1797226805.6575644,
-  "n": 45,
-  "mediaan": 219.4
+  "ts": 1797512054.357398,
+  "n": 46,
+  "mediaan": 239.5
  },
  "putter|mizuno": {
   "ts": 1797148923.672723,
@@ -90,9 +90,9 @@
   "mediaan": 65.0
  },
  "driver|callaway": {
-  "ts": 1797226785.2365973,
-  "n": 16,
-  "mediaan": 170.0
+  "ts": 1797512052.2832413,
+  "n": 15,
+  "mediaan": 175.0
  },
  "vinted|driver|callaway": {
   "ts": 1797297970.8345804,
@@ -340,7 +340,7 @@
   "mediaan": null
  },
  "fairway|taylormade": {
-  "ts": 1797160101.904276,
+  "ts": 1797512073.1883953,
   "n": 5,
   "mediaan": 75.0
  },
@@ -350,9 +350,9 @@
   "mediaan": 97.5
  },
  "vinted|fairway|taylormade": {
-  "ts": 1797160103.281242,
-  "n": 25,
-  "mediaan": 75.0
+  "ts": 1797512074.6463473,
+  "n": 28,
+  "mediaan": 59.5
  },
  "vinted|driver|taylormade": {
   "ts": 1797387296.2760386,
@@ -455,14 +455,14 @@
   "mediaan": 185.0
  },
  "fairway|titleist": {
-  "ts": 1796897483.1224117,
+  "ts": 1797512083.7212245,
   "n": 1,
   "mediaan": 85.0
  },
  "vinted|fairway|titleist": {
-  "ts": 1796897484.4501374,
-  "n": 7,
-  "mediaan": 70.0
+  "ts": 1797512085.49096,
+  "n": 6,
+  "mediaan": 95.0
  },
  "horloge|garmin|s60": {
   "ts": 1797226821.6715498,
@@ -495,13 +495,13 @@
   "mediaan": 120.0
  },
  "tas|titleist": {
-  "ts": 1797226816.593685,
+  "ts": 1797512062.3042648,
   "n": 1,
   "mediaan": 120.0
  },
  "vinted|tas|titleist": {
-  "ts": 1797226817.8727396,
-  "n": 33,
+  "ts": 1797512063.5496194,
+  "n": 35,
   "mediaan": 80.0
  },
  "horloge|garmin|s12": {
@@ -640,13 +640,13 @@
   "mediaan": 77.5
  },
  "horloge|garmin|s42": {
-  "ts": 1797226827.0625153,
+  "ts": 1797512067.1158037,
   "n": 1,
   "mediaan": 225.0
  },
  "vinted|horloge|garmin|s42": {
-  "ts": 1797226828.5720723,
-  "n": 12,
+  "ts": 1797512068.4349658,
+  "n": 13,
   "mediaan": 160.0
  },
  "vinted|driver|mizuno": {
@@ -970,7 +970,7 @@
   "mediaan": 95.0
  },
  "trolley|taylormade": {
-  "ts": 1796989260.6798773,
+  "ts": 1797512058.390679,
   "n": 0,
   "mediaan": null
  },
@@ -1130,7 +1130,7 @@
   "mediaan": 78.0
  },
  "trolley|clicgear": {
-  "ts": 1797000930.5963297,
+  "ts": 1797512071.9690335,
   "n": 0,
   "mediaan": null
  },
@@ -1195,14 +1195,14 @@
   "mediaan": 95.0
  },
  "hybride|taylormade|burner": {
-  "ts": 1797081892.005754,
+  "ts": 1797512078.5683546,
   "n": 0,
   "mediaan": null
  },
  "vinted|hybride|taylormade|burner": {
-  "ts": 1797081893.4971614,
-  "n": 3,
-  "mediaan": 60.0
+  "ts": 1797512079.9682052,
+  "n": 5,
+  "mediaan": 50.0
  },
  "driver|taylormade|r11": {
   "ts": 1797155543.4904923,
@@ -1215,7 +1215,7 @@
   "mediaan": 81.995
  },
  "trolley|callaway": {
-  "ts": 1797116790.796909,
+  "ts": 1797512059.7688677,
   "n": 0,
   "mediaan": null
  },
@@ -1625,7 +1625,7 @@
   "mediaan": null
  },
  "trolley|callaway|bigbertha": {
-  "ts": 1797226788.7541363,
+  "ts": 1797512059.7688677,
   "n": 0,
   "mediaan": null
  },
