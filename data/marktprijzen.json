@@ -570,7 +570,7 @@
   "mediaan": null
  },
  "ijzers|srixon": {
-  "ts": 1796328104.2262924,
+  "ts": 1797546215.5886576,
   "n": 0,
   "mediaan": null
  },
@@ -580,9 +580,9 @@
   "mediaan": null
  },
  "vinted|ijzers|srixon": {
-  "ts": 1796328105.7277162,
-  "n": 0,
-  "mediaan": null
+  "ts": 1797546216.8893936,
+  "n": 1,
+  "mediaan": 500.0
  },
  "set|callaway": {
   "ts": 1797440806.1668534,
@@ -1703,5 +1703,25 @@
   "ts": 1797531813.799231,
   "n": 0,
   "mediaan": null
+ },
+ "tas|garmin": {
+  "ts": 1797546220.239577,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|tas|garmin": {
+  "ts": 1797546221.4377363,
+  "n": 0,
+  "mediaan": null
+ },
+ "hybride|callaway|elyte": {
+  "ts": 1797546224.8438668,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|hybride|callaway|elyte": {
+  "ts": 1797546226.1576257,
+  "n": 7,
+  "mediaan": 130.0
  }
 }
