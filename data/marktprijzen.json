@@ -140,9 +140,9 @@
   "mediaan": null
  },
  "driver|taylormade": {
-  "ts": 1797297963.2467568,
-  "n": 6,
-  "mediaan": 165.0
+  "ts": 1797557974.6634638,
+  "n": 5,
+  "mediaan": 145.0
  },
  "vinted|driver|taylormade|sim2": {
   "ts": 1794935328.7622988,
@@ -200,14 +200,14 @@
   "mediaan": 50.0
  },
  "hybride|ping": {
-  "ts": 1797155553.7291934,
+  "ts": 1797557986.9158437,
   "n": 2,
   "mediaan": 105.0
  },
  "vinted|hybride|ping": {
-  "ts": 1797155555.4699676,
-  "n": 26,
-  "mediaan": 82.5
+  "ts": 1797557988.2594116,
+  "n": 25,
+  "mediaan": 89.0
  },
  "wedge|ping|g410": {
   "ts": 1794935362.743065,
@@ -525,22 +525,22 @@
   "mediaan": 87.0
  },
  "driver|titleist": {
-  "ts": 1797297964.7636483,
+  "ts": 1797557969.0908709,
   "n": 3,
   "mediaan": 170.0
  },
  "vinted|driver|titleist": {
-  "ts": 1797297966.0006096,
-  "n": 58,
-  "mediaan": 225.0
+  "ts": 1797557970.842181,
+  "n": 61,
+  "mediaan": 220.0
  },
  "ijzers|taylormade": {
-  "ts": 1797226809.599257,
+  "ts": 1797557976.5159023,
   "n": 5,
   "mediaan": 300.0
  },
  "vinted|ijzers|taylormade": {
-  "ts": 1797226811.1112285,
+  "ts": 1797557978.0286756,
   "n": 3,
   "mediaan": 650.0
  },
@@ -820,13 +820,13 @@
   "mediaan": 92.0
  },
  "hybride|titleist": {
-  "ts": 1797155548.6517725,
+  "ts": 1797557981.5424306,
   "n": 3,
   "mediaan": 139.0
  },
  "vinted|hybride|titleist": {
-  "ts": 1797155550.1869967,
-  "n": 37,
+  "ts": 1797557983.149268,
+  "n": 36,
   "mediaan": 90.0
  },
  "set|cobra": {
