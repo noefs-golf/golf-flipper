@@ -10,9 +10,9 @@
   "mediaan": 80.0
  },
  "vinted|putter|scotty cameron": {
-  "ts": 1797512054.357398,
-  "n": 46,
-  "mediaan": 239.5
+  "ts": 1797799134.9341784,
+  "n": 48,
+  "mediaan": 250.0
  },
  "putter|mizuno": {
   "ts": 1797531820.2688103,
@@ -30,9 +30,9 @@
   "mediaan": null
  },
  "horloge|garmin": {
-  "ts": 1797440791.5854816,
-  "n": 11,
-  "mediaan": 120.0
+  "ts": 1797799175.2409246,
+  "n": 10,
+  "mediaan": 119.995
  },
  "vinted|horloge|garmin|s20": {
   "ts": 1796821880.6174297,
@@ -80,19 +80,19 @@
   "mediaan": 60.0
  },
  "wedge|titleist": {
-  "ts": 1797531845.0017214,
+  "ts": 1797799227.945386,
   "n": 4,
   "mediaan": 225.0
  },
  "vinted|wedge|titleist": {
-  "ts": 1797531846.2699444,
-  "n": 84,
+  "ts": 1797799229.2640035,
+  "n": 80,
   "mediaan": 65.0
  },
  "driver|callaway": {
-  "ts": 1797512052.2832413,
-  "n": 15,
-  "mediaan": 175.0
+  "ts": 1797799128.348531,
+  "n": 14,
+  "mediaan": 170.0
  },
  "vinted|driver|callaway": {
   "ts": 1797681389.6113183,
@@ -100,24 +100,24 @@
   "mediaan": 81.5
  },
  "putter|odyssey": {
-  "ts": 1797440772.2034073,
+  "ts": 1797799148.5124965,
   "n": 22,
   "mediaan": 125.0
  },
  "vinted|putter|odyssey": {
-  "ts": 1797440773.61515,
-  "n": 54,
-  "mediaan": 89.25
+  "ts": 1797799149.8580673,
+  "n": 57,
+  "mediaan": 85.0
  },
  "tas|taylormade": {
-  "ts": 1797440782.1545246,
-  "n": 4,
-  "mediaan": 137.5
+  "ts": 1797799163.8137577,
+  "n": 3,
+  "mediaan": 160.0
  },
  "vinted|tas|taylormade": {
-  "ts": 1797440783.3678248,
+  "ts": 1797799165.153009,
   "n": 28,
-  "mediaan": 75.0
+  "mediaan": 90.0
  },
  "driver|mizuno|jpx": {
   "ts": 1794935319.2888665,
@@ -215,7 +215,7 @@
   "mediaan": null
  },
  "wedge|ping": {
-  "ts": 1797148928.6117437,
+  "ts": 1797799232.9066925,
   "n": 2,
   "mediaan": 30.0
  },
@@ -225,19 +225,19 @@
   "mediaan": 80.0
  },
  "vinted|wedge|ping": {
-  "ts": 1797148931.3659422,
-  "n": 45,
+  "ts": 1797799234.1949267,
+  "n": 51,
   "mediaan": 60.0
  },
  "driver|callaway|epic": {
-  "ts": 1796130994.1458895,
-  "n": 3,
+  "ts": 1797799130.144191,
+  "n": 2,
   "mediaan": 190.0
  },
  "vinted|driver|callaway|epic": {
-  "ts": 1796130997.180701,
-  "n": 13,
-  "mediaan": 160.0
+  "ts": 1797799131.441012,
+  "n": 15,
+  "mediaan": 165.0
  },
  "ijzers|callaway|apex": {
   "ts": 1797297992.0932121,
@@ -265,7 +265,7 @@
   "mediaan": null
  },
  "hybride|taylormade": {
-  "ts": 1797440767.2250724,
+  "ts": 1797799203.961514,
   "n": 3,
   "mediaan": 110.0
  },
@@ -325,14 +325,14 @@
   "mediaan": 28.0
  },
  "putter|ping": {
-  "ts": 1797531815.27467,
-  "n": 12,
-  "mediaan": 81.0
+  "ts": 1797799143.5561376,
+  "n": 10,
+  "mediaan": 103.0
  },
  "vinted|putter|ping": {
-  "ts": 1797531816.686131,
-  "n": 65,
-  "mediaan": 50.0
+  "ts": 1797799144.9314308,
+  "n": 69,
+  "mediaan": 55.0
  },
  "fairway|taylormade|m6": {
   "ts": 1794943855.9102674,
@@ -405,9 +405,9 @@
   "mediaan": 120.0
  },
  "driver|cobra": {
-  "ts": 1797440755.9064646,
-  "n": 6,
-  "mediaan": 130.0
+  "ts": 1797799121.682293,
+  "n": 5,
+  "mediaan": 40.0
  },
  "vinted|driver|cobra": {
   "ts": 1797531803.8445406,
@@ -415,14 +415,14 @@
   "mediaan": 80.0
  },
  "putter|cleveland": {
-  "ts": 1797297977.8953524,
+  "ts": 1797799138.641192,
   "n": 2,
   "mediaan": 97.5
  },
  "vinted|putter|cleveland": {
-  "ts": 1797297979.160538,
-  "n": 29,
-  "mediaan": 70.0
+  "ts": 1797799140.004227,
+  "n": 31,
+  "mediaan": 75.0
  },
  "horloge|garmin|s40": {
   "ts": 1796553162.4944456,
@@ -435,9 +435,9 @@
   "mediaan": 100.0
  },
  "vinted|horloge|garmin": {
-  "ts": 1797440793.1892734,
+  "ts": 1797799181.719062,
   "n": 74,
-  "mediaan": 122.5
+  "mediaan": 127.5
  },
  "putter|taylormade|spider": {
   "ts": 1794986438.9129994,
@@ -455,24 +455,24 @@
   "mediaan": 185.0
  },
  "fairway|titleist": {
-  "ts": 1797512083.7212245,
+  "ts": 1797799216.377201,
   "n": 1,
   "mediaan": 85.0
  },
  "vinted|fairway|titleist": {
-  "ts": 1797512085.49096,
-  "n": 6,
+  "ts": 1797799217.7026548,
+  "n": 8,
   "mediaan": 95.0
  },
  "horloge|garmin|s60": {
-  "ts": 1797531830.1774316,
+  "ts": 1797799175.2409246,
   "n": 1,
   "mediaan": 120.0
  },
  "vinted|horloge|garmin|s60": {
-  "ts": 1797531831.524305,
+  "ts": 1797799178.1917224,
   "n": 12,
-  "mediaan": 120.0
+  "mediaan": 107.5
  },
  "fairway|taylormade|sim": {
   "ts": 1796123090.9278746,
@@ -495,24 +495,24 @@
   "mediaan": 120.0
  },
  "tas|titleist": {
-  "ts": 1797512062.3042648,
+  "ts": 1797799168.850092,
   "n": 1,
   "mediaan": 120.0
  },
  "vinted|tas|titleist": {
-  "ts": 1797512063.5496194,
-  "n": 35,
-  "mediaan": 80.0
+  "ts": 1797799170.0864446,
+  "n": 36,
+  "mediaan": 72.5
  },
  "horloge|garmin|s12": {
-  "ts": 1796821874.0176663,
+  "ts": 1797799190.5158036,
   "n": 1,
   "mediaan": 119.99
  },
  "vinted|horloge|garmin|s12": {
-  "ts": 1796821875.529598,
-  "n": 24,
-  "mediaan": 100.0
+  "ts": 1797799191.838559,
+  "n": 19,
+  "mediaan": 103.0
  },
  "fairway|taylormade|stealth": {
   "ts": 1795982399.6838958,
@@ -610,7 +610,7 @@
   "mediaan": 225.0
  },
  "trolley|titleist": {
-  "ts": 1796802888.3007429,
+  "ts": 1797799162.495279,
   "n": 1,
   "mediaan": 30.0
  },
@@ -675,12 +675,12 @@
   "mediaan": 145.0
  },
  "ijzers|titleist": {
-  "ts": 1797297996.6632028,
-  "n": 2,
-  "mediaan": 337.5
+  "ts": 1797799221.387497,
+  "n": 3,
+  "mediaan": 400.0
  },
  "vinted|ijzers|titleist": {
-  "ts": 1797297997.9529927,
+  "ts": 1797799222.7345047,
   "n": 1,
   "mediaan": 1145.0
  },
@@ -695,7 +695,7 @@
   "mediaan": null
  },
  "set|titleist": {
-  "ts": 1797440812.1227472,
+  "ts": 1797799161.15428,
   "n": 0,
   "mediaan": null
  },
@@ -790,12 +790,12 @@
   "mediaan": 59.0
  },
  "ijzers|callaway|bigbertha": {
-  "ts": 1797226794.8968701,
+  "ts": 1797799154.2379289,
   "n": 0,
   "mediaan": null
  },
  "vinted|ijzers|callaway|bigbertha": {
-  "ts": 1797226798.3764744,
+  "ts": 1797799155.4663832,
   "n": 0,
   "mediaan": null
  },
@@ -845,14 +845,14 @@
   "mediaan": 32.45
  },
  "horloge|garmin|s44": {
-  "ts": 1797163994.1145856,
+  "ts": 1797799185.433088,
   "n": 0,
   "mediaan": null
  },
  "vinted|horloge|garmin|s44": {
-  "ts": 1797163995.381862,
+  "ts": 1797799187.0577734,
   "n": 4,
-  "mediaan": 232.5
+  "mediaan": 215.0
  },
  "tas|callaway|bigbertha": {
   "ts": 1796247571.5505219,
@@ -965,7 +965,7 @@
   "mediaan": 132.5
  },
  "trolley|big max": {
-  "ts": 1796989259.4026954,
+  "ts": 1797799202.267927,
   "n": 3,
   "mediaan": 95.0
  },
@@ -1155,14 +1155,14 @@
   "mediaan": null
  },
  "driver|cobra|king": {
-  "ts": 1797440762.228979,
+  "ts": 1797799121.682293,
   "n": 3,
   "mediaan": 30.0
  },
  "vinted|driver|cobra|king": {
-  "ts": 1797440763.6171193,
-  "n": 34,
-  "mediaan": 47.5
+  "ts": 1797799124.6714885,
+  "n": 33,
+  "mediaan": 45.0
  },
  "driver|taylormade|stealth": {
   "ts": 1795608504.912245,
@@ -1195,14 +1195,14 @@
   "mediaan": 95.0
  },
  "hybride|taylormade|burner": {
-  "ts": 1797512078.5683546,
+  "ts": 1797799203.961514,
   "n": 0,
   "mediaan": null
  },
  "vinted|hybride|taylormade|burner": {
-  "ts": 1797512079.9682052,
+  "ts": 1797799206.837785,
   "n": 5,
-  "mediaan": 50.0
+  "mediaan": 45.0
  },
  "driver|taylormade|r11": {
   "ts": 1797155543.4904923,
@@ -1280,7 +1280,7 @@
   "mediaan": null
  },
  "vinted|afstandsmeter|garmin": {
-  "ts": 1797387335.8291545,
+  "ts": 1797799195.371627,
   "n": 0,
   "mediaan": null
  },
@@ -1743,5 +1743,20 @@
   "ts": 1797681412.4935024,
   "n": 6,
   "mediaan": 105.0
+ },
+ "vinted|afstandsmeter|garmin|approachz30": {
+  "ts": 1797799195.371627,
+  "n": 0,
+  "mediaan": null
+ },
+ "hybride|callaway|bigbertha": {
+  "ts": 1797799210.9611468,
+  "n": 0,
+  "mediaan": null
+ },
+ "vinted|hybride|callaway|bigbertha": {
+  "ts": 1797799212.3539655,
+  "n": 0,
+  "mediaan": null
  }
 }
