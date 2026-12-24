@@ -800,14 +800,14 @@
   "mediaan": null
  },
  "fairway|ping": {
-  "ts": 1797463648.7211294,
-  "n": 3,
-  "mediaan": 150.0
+  "ts": 1798141429.3394523,
+  "n": 1,
+  "mediaan": 25.0
  },
  "vinted|fairway|ping": {
-  "ts": 1797463650.033523,
+  "ts": 1798141430.5765123,
   "n": 6,
-  "mediaan": 26.5
+  "mediaan": 66.0
  },
  "fairway|callaway|mavrik": {
   "ts": 1795105768.4643698,
@@ -1120,14 +1120,14 @@
   "mediaan": 90.0
  },
  "tas|mizuno": {
-  "ts": 1797298006.072031,
+  "ts": 1798141424.185054,
   "n": 2,
   "mediaan": 65.0
  },
  "vinted|tas|mizuno": {
-  "ts": 1797298007.2894554,
-  "n": 20,
-  "mediaan": 78.0
+  "ts": 1798141425.7298965,
+  "n": 18,
+  "mediaan": 77.5
  },
  "trolley|clicgear": {
   "ts": 1797512071.9690335,
